@@ -1,12 +1,8 @@
-name: Deploy Pages
+# .github/workflows/pages.yml
+name: Deploy website
 
 on:
-  push:
-    branches: [master, main]
   workflow_dispatch:
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 permissions:
   contents: read
@@ -14,29 +10,60 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: simple-stt-pages
+  cancel-in-progress: false
 
 jobs:
   deploy:
-    if: github.repository == 'simple-stt/simple-stt.github.io'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload dist artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Checkout reviewed deployment branch
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          path: ./dist
-
-      - name: Deploy to GitHub Pages
+          ref: gh-pages
+          path: site
+          persist-credentials: false
+      - name: Configure Pages
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: Verify site and release assets
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node - <<'JS'
+          const fs = require('node:fs')
+          const { execFileSync } = require('node:child_process')
+          const { createHash } = require('node:crypto')
+          const receipt = require('./release.json')
+          const manifest = require('./downloads/manifest.json')
+          if (receipt.repository !== process.env.GITHUB_REPOSITORY ||
+              receipt.tag !== manifest.tag || manifest.schema !== 2)
+            throw Error('Release destination mismatch')
+          for (const item of receipt.files) {
+            const bytes = fs.readFileSync(item.file)
+            if (createHash('sha256').update(bytes).digest('hex') !== item.sha256)
+              throw Error('Website checksum mismatch: ' + item.file)
+          }
+          const release = JSON.parse(execFileSync('gh', [
+            'release', 'view', receipt.tag, '--repo', receipt.repository,
+            '--json', 'isDraft,assets'
+          ]))
+          if (release.isDraft) throw Error('Release is still a draft')
+          for (const item of [...manifest.distributions, manifest.notices]) {
+            const asset = release.assets.find(asset => asset.name === item.file)
+            if (!asset || asset.size !== item.bytes ||
+                asset.digest !== 'sha256:' + item.sha256)
+              throw Error('Release asset mismatch: ' + item.file)
+          }
+          JS
+      - name: Upload reviewed site
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+      - name: Deploy Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

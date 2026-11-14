@@ -1,0 +1,50 @@
+{
+  "name": "@simple-stt/sdk",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Internal source SDK for the Simple STT workspace",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./sdk.js"
+    },
+    "./browser": {
+      "import": "./browser.js"
+    },
+    "./editor": {
+      "import": "./editor/binding.js"
+    },
+    "./corrections": {
+      "import": "./corrections/text.js"
+    },
+    "./storage": {
+      "import": "./storage.js"
+    },
+    "./vue": {
+      "import": "./ui/vue.js"
+    }
+  },
+  "engines": {
+    "node": ">=20.19",
+    "npm": ">=8"
+  },
+  "peerDependencies": {
+    "emlet": "0.1.4",
+    "levelplane": "^0.1.1",
+    "vue": "^3.5.43"
+  },
+  "peerDependenciesMeta": {
+    "emlet": {
+      "optional": true
+    },
+    "levelplane": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@noble/ciphers": "1.3.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "revision": "2623a2953f6ff3d2c1e61740c6cdb7168133479b",
+  "files": [
+    {
+      "name": "ort.wasm.min.mjs",
+      "bytes": 48259,
+      "sha256": "6ef726f355b791129f7ddf3f62e7877a16b9b777abe87004b8ab306e6b9cf265",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "ort-wasm-simd-threaded.mjs",
+      "bytes": 20856,
+      "sha256": "30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "ort-wasm-simd-threaded.wasm",
+      "bytes": 11210254,
+      "sha256": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4",
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "silero_vad_v5.onnx",
+      "bytes": 2327524,
+      "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f",
+      "contentType": "application/octet-stream"
+    }
+  ]
+}

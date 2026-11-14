@@ -1,0 +1,33 @@
+{
+  "modelRevision": "741118687e1f008f06d1351a402a731274789790",
+  "engineRevision": "d6c7d6a2e9655505e0f8e23339356dd1705900eb",
+  "modelFiles": [
+    {
+      "name": "whistle.cact",
+      "remote": "whistle.cact",
+      "bytes": 16919407,
+      "revision": "741118687e1f008f06d1351a402a731274789790",
+      "repository": "whistle",
+      "sha256": "b6e02f048568ac5d01a2042556c658061e699acbc0aa2a1439f52f3d461dffeb",
+      "contentType": "application/octet-stream"
+    },
+    {
+      "name": "needle.cjs",
+      "remote": "wasm/needle.js",
+      "bytes": 62082,
+      "revision": "d6c7d6a2e9655505e0f8e23339356dd1705900eb",
+      "repository": "needle3",
+      "sha256": "a675c66f506a1b6f922d852c0cc0b82a843ce9d0fab6a80a408106f516df126f",
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "name": "needle.wasm",
+      "remote": "wasm/needle.wasm",
+      "bytes": 930545,
+      "revision": "d6c7d6a2e9655505e0f8e23339356dd1705900eb",
+      "repository": "needle3",
+      "sha256": "7b73d09c17923bf81d6bdb82e19b3c343b8994f83d512ddec52eec9f6b029802",
+      "contentType": "application/wasm"
+    }
+  ]
+}
