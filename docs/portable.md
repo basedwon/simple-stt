@@ -8,7 +8,7 @@ It uses the shared editor, SDK, speech sessions, visualizer, vocabulary, correct
 
 ## Use the offline file
 
-Download [simple-stt-offline.html](https://github.com/basedwon/simple-stt/releases/download/v2.0.1/simple-stt-offline.html), then:
+Download [simple-stt-offline.html](https://github.com/basedwon/simple-stt/releases/download/v2.0.2/simple-stt-offline.html), then:
 
 1. Open `simple-stt-offline.html` as a top-level browser page.
 2. Choose **Whistle**.

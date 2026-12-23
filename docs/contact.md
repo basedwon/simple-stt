@@ -22,7 +22,9 @@ The form requests `autocomplete="off"`, but the browser controls its own saved-e
 
 Vite includes this value in client code. Web3Forms describes its access key as a [public form identifier](https://docs.web3forms.com/getting-started/faq), so use the recipient-specific form key rather than a secret service credential.
 
-The shared contact implementation is used wherever the contact surface is included. A generated distribution keeps the value present when it was built. Without a configured key, the Send action is disabled.
+The shared contact implementation is used wherever the contact surface is included. A generated distribution keeps the value present when it was built. Without a configured key, the form reports that it is unavailable and
+the Send action is disabled. Official direct and store releases require
+the form identifier to be present in every built distribution.
 
 The deployed page must be able to reach the HTTPS submission endpoint under its browser, network and content-security policies. Offline use cannot deliver a contact message. A build or mocked request check does not establish real email delivery.
 

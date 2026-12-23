@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "kind": "simple-stt-public-package",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "repository": {
     "type": "git",
     "url": "https://github.com/basedwon/simple-stt.git"
   },
-  "tag": "v2.0.1",
+  "tag": "v2.0.2",
   "source": {
     "kind": "git",
-    "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
+    "head": "ea159de8bcce0e975bb8a1b32f0cd364cfe6ae4a",
     "changes": "",
     "changedFiles": [],
     "files": [
@@ -470,8 +470,8 @@
       },
       {
         "file": "docs/contact.md",
-        "bytes": 3105,
-        "sha256": "e3831cbe569801610af3ce02d81afcddeeddd0e50504346186951b20d08667f6"
+        "bytes": 3255,
+        "sha256": "9fe3f991250d9ae9ffb9acd0a57b6783080de315d5c1379b231c95e5c17cab57"
       },
       {
         "file": "docs/guides/audio-cpp-tts-windows.md",
@@ -836,7 +836,7 @@
       {
         "file": "package.json",
         "bytes": 5408,
-        "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
+        "sha256": "b789be1f51799706dd94ea11b1e782f45baac5683e12208df7e99e00249b17ed"
       },
       {
         "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -981,7 +981,7 @@
       {
         "file": "packages/daemon/package.json",
         "bytes": 824,
-        "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
+        "sha256": "2832533dfeab452c2837d67e3fe9e3c6ecb518ba0b34a8ce1cab198165aee8b0"
       },
       {
         "file": "packages/daemon/service.cjs",
@@ -1101,7 +1101,7 @@
       {
         "file": "public/package.json",
         "bytes": 884,
-        "sha256": "face188dc8d5eca3adbb564fc9ed8ded6025333ce672665e339f1bc644cc1e66"
+        "sha256": "8e1e03336835fa963b6fa7aeb12b7623dc036bfdcbf7d53f5e9292830ab921c6"
       },
       {
         "file": "public/README.md",
@@ -1668,8 +1668,8 @@
     },
     {
       "file": "docs/contact.md",
-      "bytes": 3105,
-      "sha256": "e3831cbe569801610af3ce02d81afcddeeddd0e50504346186951b20d08667f6"
+      "bytes": 3255,
+      "sha256": "9fe3f991250d9ae9ffb9acd0a57b6783080de315d5c1379b231c95e5c17cab57"
     },
     {
       "file": "docs/corrections.md",
@@ -1679,7 +1679,7 @@
     {
       "file": "docs/extension.md",
       "bytes": 12225,
-      "sha256": "1c0d41305afd70eb6c613301c0e31144dacdb5bf69f5eb768019795c7e2a5c6e"
+      "sha256": "09e26d49b3f2ff41c4e64484329f1e6366672208276edea3be7816b132b49c30"
     },
     {
       "file": "docs/guides/audio-cpp-tts-windows.md",
@@ -1729,7 +1729,7 @@
     {
       "file": "docs/portable.md",
       "bytes": 5490,
-      "sha256": "25a5ba8ea8ce314bd4c5a4d0a5c6ddc2c2d00b8fc9ccc15ba051949d49357147"
+      "sha256": "057c812f29b9150e6012440efc5e57086800887e083bfc23b9e5da63dc20f4f2"
     },
     {
       "file": "docs/privacy.md",
@@ -2119,7 +2119,7 @@
     {
       "file": "package.json",
       "bytes": 2008,
-      "sha256": "81ede5a153d16eb69efb843070e0d0372d5dc78f515af89941abacaa0be63f88"
+      "sha256": "1021ed5228d3ea638fedf7e93f8e27533988dba0ecf9690a7e60fb3bf357544c"
     },
     {
       "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -2264,7 +2264,7 @@
     {
       "file": "packages/daemon/package.json",
       "bytes": 824,
-      "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
+      "sha256": "2832533dfeab452c2837d67e3fe9e3c6ecb518ba0b34a8ce1cab198165aee8b0"
     },
     {
       "file": "packages/daemon/service.cjs",
@@ -2289,7 +2289,7 @@
     {
       "file": "README.md",
       "bytes": 14966,
-      "sha256": "8241dde13e2932479346851bd916713bbe869b2437f9ad2a944464d86577d7ec"
+      "sha256": "a1642ea604a07dbd48f964652d77d37239e04b412a76d735e3682ca87afc7daf"
     },
     {
       "file": "scripts/install-kokoro-server.cjs",
@@ -2351,5 +2351,5 @@
     "references": 304,
     "packages": 4
   },
-  "bytes": 3038964
+  "bytes": 3039114
 }
