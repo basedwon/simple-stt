@@ -21,7 +21,12 @@ async function readVerified(response, file, crypto, onProgress) {
       `${file.name}: verified local asset endpoint unavailable`)
   }
   const length = response.headers.get('content-length')
-  if (length !== null && length !== String(file.bytes)) {
+  const encoding = (response.headers.get('content-encoding') || '')
+    .trim().toLowerCase()
+  // Fetch decodes compressed responses, but Content-Length describes the
+  // encoded transfer. Always verify the bounded decoded stream and hash.
+  if ((!encoding || encoding === 'identity') &&
+      length !== null && length !== String(file.bytes)) {
     throw error('MODEL_CHECKSUM', `${file.name}: size mismatch`)
   }
   const reader = response.body?.getReader()

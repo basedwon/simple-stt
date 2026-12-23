@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "kind": "simple-stt-public-package",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "repository": {
     "type": "git",
     "url": "https://github.com/basedwon/simple-stt.git"
   },
-  "tag": "v2.0.0",
+  "tag": "v2.0.1",
   "source": {
     "kind": "git",
-    "head": "2713917de3ce9edc5b8ef008f1ae9e3b28c2495f",
+    "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
     "changes": "",
     "changedFiles": [],
     "files": [
@@ -170,8 +170,8 @@
       },
       {
         "file": "adapters/recognition/whistle/cache.js",
-        "bytes": 4226,
-        "sha256": "56944e0cd750f573f6630d7860d067559e2977687f911aeb3422a8064d7b5b9a"
+        "bytes": 4516,
+        "sha256": "1fabf7ef1c9397653b76f3430dea906225e83323cc1fdfe07621ebcf81681617"
       },
       {
         "file": "adapters/recognition/whistle/capture.js",
@@ -645,8 +645,8 @@
       },
       {
         "file": "lib/editor/shortcuts.js",
-        "bytes": 8971,
-        "sha256": "d35aad351ae0eb2a23eaf43908abdcb1af1fca2b5374b1951822f46014040d3b"
+        "bytes": 8983,
+        "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
       },
       {
         "file": "lib/editor/workspace-editor.js",
@@ -670,8 +670,8 @@
       },
       {
         "file": "lib/runtime/browser-runtime.js",
-        "bytes": 20038,
-        "sha256": "10f62564a34b1fd0884a2ec2cd8ba3a719e90e7d86137c0b4bae406428317f3d"
+        "bytes": 20305,
+        "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
       },
       {
         "file": "lib/runtime/browser-storage.js",
@@ -680,13 +680,13 @@
       },
       {
         "file": "lib/runtime/create-simple-stt.js",
-        "bytes": 11454,
-        "sha256": "0e3946a23bc994d96e036136c21e3e50f7a0a7df6b8994a947c759e678a1d37e"
+        "bytes": 11591,
+        "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
       },
       {
         "file": "lib/runtime/create-workspace.js",
-        "bytes": 19570,
-        "sha256": "a832613695981c801fb2c74b6ecfd8d8979ffc0d111be62e6adb3229d4421de2"
+        "bytes": 19678,
+        "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
       },
       {
         "file": "lib/runtime/delivery.js",
@@ -836,7 +836,7 @@
       {
         "file": "package.json",
         "bytes": 5408,
-        "sha256": "e472d3055a37f43702fb671cfded195c565af992240feca498da81ef934f0815"
+        "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
       },
       {
         "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -981,7 +981,7 @@
       {
         "file": "packages/daemon/package.json",
         "bytes": 824,
-        "sha256": "51fb3e2b8141e8d94a229d40de8b0317243864788f9f9d39e94d1869ded2479f"
+        "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
       },
       {
         "file": "packages/daemon/service.cjs",
@@ -1101,12 +1101,12 @@
       {
         "file": "public/package.json",
         "bytes": 884,
-        "sha256": "e6d12d008109cc9cb08768fa1eb1e394cae8660cdfbcfd45f250cc7e22edc402"
+        "sha256": "face188dc8d5eca3adbb564fc9ed8ded6025333ce672665e339f1bc644cc1e66"
       },
       {
         "file": "public/README.md",
-        "bytes": 14885,
-        "sha256": "fec2e0d53df51f9380201237a002f46fee14886578c91afb0e3d997f16b1cf4c"
+        "bytes": 14961,
+        "sha256": "69cede997a145ae3e9dbc05e27a248a384e9771b2555d70708589dea8b54b1b8"
       },
       {
         "file": "public/test/package.test.cjs",
@@ -1125,8 +1125,8 @@
       },
       {
         "file": "scripts/export-source.cjs",
-        "bytes": 14606,
-        "sha256": "bc52a0efef029716df759bc809c455c874c1b92182bb4b723607d5bd9e3b7334"
+        "bytes": 15158,
+        "sha256": "af25070fab774d138e87c59c82e4ed844f4b528ca83db60b58386cb50f091caa"
       },
       {
         "file": "scripts/install-kokoro-server.cjs",
@@ -1368,8 +1368,8 @@
     },
     {
       "file": "adapters/recognition/whistle/cache.js",
-      "bytes": 4226,
-      "sha256": "56944e0cd750f573f6630d7860d067559e2977687f911aeb3422a8064d7b5b9a"
+      "bytes": 4516,
+      "sha256": "1fabf7ef1c9397653b76f3430dea906225e83323cc1fdfe07621ebcf81681617"
     },
     {
       "file": "adapters/recognition/whistle/capture.js",
@@ -1679,7 +1679,7 @@
     {
       "file": "docs/extension.md",
       "bytes": 12225,
-      "sha256": "e2aaf6d9e679bf1f705e53cabd44f820534a47501ec37fcc4bd1760d96de5300"
+      "sha256": "1c0d41305afd70eb6c613301c0e31144dacdb5bf69f5eb768019795c7e2a5c6e"
     },
     {
       "file": "docs/guides/audio-cpp-tts-windows.md",
@@ -1729,7 +1729,7 @@
     {
       "file": "docs/portable.md",
       "bytes": 5490,
-      "sha256": "bb6966ea9223f6bd3a6343fc9023f77aad40391dd46bb3727b3da468e484dfdf"
+      "sha256": "25a5ba8ea8ce314bd4c5a4d0a5c6ddc2c2d00b8fc9ccc15ba051949d49357147"
     },
     {
       "file": "docs/privacy.md",
@@ -1918,8 +1918,8 @@
     },
     {
       "file": "lib/editor/shortcuts.js",
-      "bytes": 8971,
-      "sha256": "d35aad351ae0eb2a23eaf43908abdcb1af1fca2b5374b1951822f46014040d3b"
+      "bytes": 8983,
+      "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
     },
     {
       "file": "lib/editor/workspace-editor.js",
@@ -1943,8 +1943,8 @@
     },
     {
       "file": "lib/runtime/browser-runtime.js",
-      "bytes": 20038,
-      "sha256": "10f62564a34b1fd0884a2ec2cd8ba3a719e90e7d86137c0b4bae406428317f3d"
+      "bytes": 20305,
+      "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
     },
     {
       "file": "lib/runtime/browser-storage.js",
@@ -1953,13 +1953,13 @@
     },
     {
       "file": "lib/runtime/create-simple-stt.js",
-      "bytes": 11454,
-      "sha256": "0e3946a23bc994d96e036136c21e3e50f7a0a7df6b8994a947c759e678a1d37e"
+      "bytes": 11591,
+      "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
     },
     {
       "file": "lib/runtime/create-workspace.js",
-      "bytes": 19570,
-      "sha256": "a832613695981c801fb2c74b6ecfd8d8979ffc0d111be62e6adb3229d4421de2"
+      "bytes": 19678,
+      "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
     },
     {
       "file": "lib/runtime/delivery.js",
@@ -2119,7 +2119,7 @@
     {
       "file": "package.json",
       "bytes": 2008,
-      "sha256": "a71faf609411b547eedef4bb9371d3aacd920d824ac5c926e4b8f4deee0342ae"
+      "sha256": "81ede5a153d16eb69efb843070e0d0372d5dc78f515af89941abacaa0be63f88"
     },
     {
       "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -2264,7 +2264,7 @@
     {
       "file": "packages/daemon/package.json",
       "bytes": 824,
-      "sha256": "51fb3e2b8141e8d94a229d40de8b0317243864788f9f9d39e94d1869ded2479f"
+      "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
     },
     {
       "file": "packages/daemon/service.cjs",
@@ -2288,8 +2288,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 14890,
-      "sha256": "05c89edd7a05daae09494540ebee92da1566519f26b60f59027d8b1dbc7fe952"
+      "bytes": 14966,
+      "sha256": "8241dde13e2932479346851bd916713bbe869b2437f9ad2a944464d86577d7ec"
     },
     {
       "file": "scripts/install-kokoro-server.cjs",
@@ -2348,8 +2348,8 @@
     }
   ],
   "closure": {
-    "references": 303,
+    "references": 304,
     "packages": 4
   },
-  "bytes": 3038074
+  "bytes": 3038964
 }

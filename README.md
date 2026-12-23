@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://simple-stt.com"><img src="https://img.shields.io/badge/web-simple--stt.com-16a34a" alt="Open Simple STT"></a>
   <a href="https://github.com/basedwon/simple-stt/actions/workflows/checks.yml"><img src="https://github.com/basedwon/simple-stt/actions/workflows/checks.yml/badge.svg" alt="Package checks"></a>
-  <a href="https://github.com/basedwon/simple-stt/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/GitHub-Releases-16a34a" alt="GitHub Releases"></a>
+  <a href="https://github.com/basedwon/simple-stt/releases/tag/v2.0.1"><img src="https://img.shields.io/badge/GitHub-Releases-16a34a" alt="GitHub Releases"></a>
   <a href="https://www.npmjs.com/package/simplestt"><img src="https://img.shields.io/badge/npm-SDK_%2B_CLI-cb3837?logo=npm" alt="npm SDK and CLI"></a>
   <a href="#local-service"><img src="https://img.shields.io/badge/node-%3E%3D20.19-339933?logo=nodedotjs" alt="Node 20.19 or newer"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/SDK%20license-MIT-blue" alt="SDK and CLI MIT license"></a>
@@ -23,7 +23,7 @@
 
 <p align="center">
   <strong><a href="https://simple-stt.com">Open Simple STT</a></strong>
-  · <a href="https://github.com/basedwon/simple-stt/releases/tag/v2.0.0">Downloads</a>
+  · <a href="https://github.com/basedwon/simple-stt/releases/tag/v2.0.1">Downloads</a>
   · <a href="#sdk">SDK</a>
   · <a href="docs/privacy.md">Privacy</a>
   · <a href="https://github.com/basedwon/simple-stt/issues">Issues</a>
@@ -50,7 +50,7 @@ are available if you choose to connect them.
 **[Open Simple STT](https://simple-stt.com)** — that's it.
 
 1. Press the microphone button and allow microphone access.
-2. Start talking. Whistle is the default recognition engine.
+2. Start talking. Browser dictation is selected when supported; otherwise Whistle.
 3. Edit, copy or send your text wherever you need it.
 
 No installation or account is needed. Use a compatible browser such as
@@ -61,7 +61,7 @@ install it as a web app where your browser supports that.
 ### 2. Install the browser extension
 
 For everyday voice typing across websites, grab
-**[simple-stt-extension.zip](https://github.com/basedwon/simple-stt/releases/download/v2.0.0/simple-stt-extension.zip)**.
+**[simple-stt-extension.zip](https://github.com/basedwon/simple-stt/releases/download/v2.0.1/simple-stt-extension.zip)**.
 
 1. Extract the ZIP.
 2. In Chrome (116 or newer), open `chrome://extensions`.
@@ -69,7 +69,8 @@ For everyday voice typing across websites, grab
    extracted folder containing `manifest.json`.
 4. Pin **Simple STT** and open its workspace.
 
-Whistle is the default for dictation. Read aloud automatically chooses
+Browser dictation is selected when supported; choose Whistle for private,
+on-device speech. Read aloud automatically chooses
 a device voice, a browser voice, or Piper WASM when neither is available.
 Keep the workspace open while recording. **Live insertion** sends new
 speech into a supported focused browser field. Select text on a website
@@ -79,7 +80,7 @@ is needed. See the [extension guide](docs/extension.md).
 
 ### 3. Take it offline
 
-Download **[simple-stt-offline.html](https://github.com/basedwon/simple-stt/releases/download/v2.0.0/simple-stt-offline.html)**,
+Download **[simple-stt-offline.html](https://github.com/basedwon/simple-stt/releases/download/v2.0.1/simple-stt-offline.html)**,
 save it anywhere, and open it in a compatible browser.
 
 One file. Put it on a USB drive, keep a copy on your laptop, or take it
@@ -292,6 +293,6 @@ and extension are the best way to use Simple STT today.
 
 ## License
 
-The [MIT license](LICENSE) covers the SDK and CLI code, including the local service. The logo and promotional artwork carry separate [application terms](LICENSE-APPLICATION). Official application builds and application-specific UI are covered by the [Simple STT Application License](LICENSE-APPLICATION), which permits personal and commercial use and redistribution of unmodified official builds. The application source is not distributed. Speech engines, models and dependencies retain their own licenses. See the [companion notices download](https://github.com/basedwon/simple-stt/releases/download/v2.0.0/simple-stt-notices.zip). Keep the notices with redistributed application downloads.
+The [MIT license](LICENSE) covers the SDK and CLI code, including the local service. The logo and promotional artwork carry separate [application terms](LICENSE-APPLICATION). Official application builds and application-specific UI are covered by the [Simple STT Application License](LICENSE-APPLICATION), which permits personal and commercial use and redistribution of unmodified official builds. The application source is not distributed. Speech engines, models and dependencies retain their own licenses. See the [companion notices download](https://github.com/basedwon/simple-stt/releases/download/v2.0.1/simple-stt-notices.zip). Keep the notices with redistributed application downloads.
 
 The direct-download extension and web/local variants include semantic History where supported. The SDK and local service are separate from built application releases.

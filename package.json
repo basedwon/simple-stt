@@ -1,6 +1,6 @@
 {
   "name": "simplestt",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Offline-first voice typing, streaming speech recognition, neural read aloud, searchable history, and a local model manager, SDK and CLI.",
   "license": "SEE LICENSE IN LICENSE-APPLICATION",
   "homepage": "https://simple-stt.com",

@@ -1,6 +1,6 @@
 {
   "name": "@simple-stt/daemon",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Simple STT local service and reusable host SDK",
   "type": "commonjs",
   "main": "./service.cjs",
