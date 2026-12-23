@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy and data use — Simple STT</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;background:#161616;
+color:#eee;max-width:850px;margin:auto;padding:26px}a{color:#6ddd97}
+h1,h2{line-height:1.25}table{border-collapse:collapse;width:100%}
+td,th{padding:10px;border:1px solid #444;text-align:left;
+vertical-align:top}p,li{overflow-wrap:anywhere}</style></head>
+<body><nav><a href="./">Simple STT</a></nav><main>
+<h1>Privacy and data use</h1>
+<p>Updated December 20, 2026.</p>
+<p>Simple STT processes speech and text so you can dictate, edit, correct, review and insert your words. <strong>Where your audio or text goes depends on the features and providers you choose.</strong> Whistle performs speech recognition on your device; other modes can send audio or text to a service.</p>
+<p>This notice covers the Simple STT app and browser extension by Basedwon, the optional local service and the downloadable desktop workspace where these features are available. An application that embeds the Simple STT SDK can supply its own storage, providers and delivery adapters; that application's privacy information also applies.</p>
+<h2>Chrome extension and Limited Use</h2>
+<p>The Simple STT extension will use information received through Chrome and other Google APIs for its speech workspace in accordance with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. This covers dictation, review, editing, saving, inserting and reading text, generating audio and supporting those features. The extension does not sell that information, use it to target ads or build browsing profiles, or send it to data brokers. It shares data only as needed for those functions or as allowed by the policy, including for security or legal obligations. Human access to that information is limited to the exceptions in the policy, such as your specific request for help with information you choose to share.</p>
+<h2>Speech recognition and read-aloud</h2>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What happens to your data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Whistle</strong></td>
+<td>Audio is processed by the local speech engine. The bundled offline HTML and extension include the model and engine. The hosted web app must first obtain its app/model assets; downloading those assets is separate from uploading audio.</td>
+</tr>
+<tr>
+<td><strong>Browser speech</strong></td>
+<td>Your browser's speech-recognition service receives audio and may process it remotely. Its availability, network requirements and data practices depend on the browser/service.</td>
+</tr>
+<tr>
+<td><strong>Sherpa X-ASR</strong></td>
+<td>Microphone PCM is streamed to the explicitly connected local recognition host.</td>
+</tr>
+<tr>
+<td><strong>Silero VAD</strong></td>
+<td>Voice activity classification runs in a browser worker using microphone PCM; it does not send audio to a cloud classifier.</td>
+</tr>
+<tr>
+<td><strong>Deepgram / Soniox</strong></td>
+<td>Microphone audio streams to the selected cloud provider using your session API key. Voice activity gating can reduce idle streaming; billing and retention are determined by that provider.</td>
+</tr>
+<tr>
+<td><strong>Local STT</strong></td>
+<td>Simple STT sends recorded audio chunks or a selected audio file, together with the model selection, to your configured localhost transcription service. A local connection does not control what that separate service does with the data.</td>
+</tr>
+<tr>
+<td><strong>Remote STT</strong></td>
+<td>Simple STT sends audio or the selected audio file and model selection to your configured HTTPS transcription service. A supplied API key is sent to that service for authorization.</td>
+</tr>
+<tr>
+<td><strong>Kokoro / Piper (browser)</strong></td>
+<td>Text is synthesized in a local browser worker; model downloads are separate from text processing.</td>
+</tr>
+<tr>
+<td><strong>Kokoro / Piper (server)</strong></td>
+<td>Text, voice and synthesis settings are sent to the connected local speech host.</td>
+</tr>
+<tr>
+<td><strong>Read Aloud</strong></td>
+<td>Browser read-aloud gives text to the selected browser/OS voice. The configurable speech API sends text and voice/model settings to the endpoint you choose, which can be localhost or an HTTPS service. If you supply a session API key for HTTPS TTS, it is sent to that endpoint for authorization. Authenticated TTS audio is not placed in the persistent speech cache. Generated audio may be retained in app memory for replay.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Generate audio file</strong> uses the selected text or, when there is no selection, the whole draft, even when the caret is in the middle. Your selected file-capable voice processes the text as described above. A configured speech API receives the text in portions. The resulting WAV contains synthetic speech and a standard file comment identifying it as AI-generated by Simple STT. The comment contains no user or draft identifier and may be removed by audio editors. It is saved to your chosen file or browser download location and is readable by anyone with access to the file. Share only material you have the right to use, and make clear when shared audio is synthetic.</p>
+<p><strong>Microphone access</strong> begins at your request after any required permission. Capture can continue while another tab is active, through silence and after a temporary interruption. Reloading a tab in which you left capture active may resume that session. Use <strong>Stop</strong> to end it before leaving the microphone unattended. Check that people whose voices may be captured know about it and that you have the necessary permission. Opening the extension popup or enabling Live insertion alone does not start recording. Simple STT does not silently switch to another speech provider when the selected provider fails.</p>
+<p>The browser and services you choose have their own practices. This page does not promise where they process data, how long they retain it, or whether they use it for training. Review those providers' terms before sending sensitive material.</p>
+<h2>Saved work and credentials</h2>
+<p>The Chrome Web Store version uses keyword and fuzzy history search. Some other builds can also derive local semantic search indexes. Session data helps the extension route commands, including tab or document identifiers, page URLs, destination field labels, capture and playback state and paragraph counts. The Live insertion preference persists across sessions. The tab can also store whether recording was active when reloaded.</p>
+<p>The built-in app saves draft text, preferences, corrections/vocabulary, recent editing or delivery information, and retained sent History in the selected workspace storage. History search can create local derived indexes from that text. The normal workspace database is not an archive of microphone audio. Supported PCM providers may retain recent unconfirmed audio temporarily in memory; saving a recovery WAV is an explicit download.</p>
+<p>Browser storage belongs to the relevant browser profile and app origin. A website/PWA workspace and an extension workspace are separate; different browsers, profiles, origins or extension identities can also have separate data. Opening another distribution does not automatically synchronize them. If persistent browser storage is unavailable, work may remain only in memory; use Export to keep a copy.</p>
+<p>You can explicitly connect a Simple STT local service and select its workspace storage or clipboard. That service maintains a separate store. Connecting does not silently merge your browser workspace into it. A daemon-served web app uses its own server workspace by default, independently of its port. The hosted website and extension normally retain separate browser workspaces.</p>
+<p>When multiple clients use the same service workspace, accepted updates can appear on other connected clients. A browser can keep separate recovery journals in local storage even when the service is the selected workspace. These contain draft text and edits, timestamps, generation identifiers and a source label that can include the service URL. Previous drafts can survive clearing the active draft, switching stores, closing a tab or disconnecting. Treat a shared browser profile as shared access to those copies. Avoid putting credentials in text or endpoint URLs.</p>
+<p>Generated audio from unkeyed requests can be reused in app memory after playback or Stop, including in the extension. This session cache is limited to 128 MiB and 512 portions, and is cleared when switching pages or synthesis configurations or closing the app. Browser and device voices do not expose generated audio samples. Separately, on supported HTTP(S) web origins, Read Aloud can cache generated audio for reuse when no API key is supplied. The browser cache uses a digest of the request as the lookup key. The audio remains playable. The default cache limits are 64 entries and 32 MiB. Clips become ineligible for reuse after an hour. Expired clips can remain until cache maintenance runs on later access or the browser data is removed. The ordinary Chrome extension origin does not use this persistent audio cache. Model downloads can remain cached separately.</p>
+<p>The remote recognition API-key, HTTPS TTS API-key and local-service authorization fields in the built-in browser app use session memory, rather than saved workspace preferences or exports. A configured endpoint URL can be saved. Service-side credentials and credentials managed by an SDK host have their own lifecycle.</p>
+<p>The standard Levelplane browser and local-service workspaces encrypt stored values with AES-256-GCM, including draft, corrections, History and derived index values. The browser also encrypts synchronous draft recovery records. Browser keys are wrapped using a non-extractable Web Crypto key in a separate IndexedDB key store. The local service keeps its own random key in a separate private file. Neither arrangement guarantees protection from someone with access to the unlocked browser profile, operating-system account or running app. Record identifiers and storage sizes are not hidden. Back up important data before clearing browser storage or removing the local key; losing the key can make encrypted data unreadable.</p>
+<p>An upgrade copies and verifies legacy workspace records in a new encrypted database, retaining the former database to avoid deleting recoverable data or writes from older clients. Previously stored records may therefore remain readable until the operator explicitly retires the legacy store. Exported JSON, compressed backups, WAV files, and the optional hosted-web audio cache are not encrypted by this mechanism. Compression does not encrypt files. Protect such files as you would other documents containing your words.</p>
+<h2>Clipboard, live insertion and native paste</h2>
+<p>Clipboard controls read or write clipboard text when you use them. Copy and cut in the regular extension use the browser clipboard. If you explicitly select a connected local service for clipboard or use native paste, the corresponding text is sent to that service and, for paste, to the destination application under its granted capabilities.</p>
+<p>The extension can use temporary access to an invoked tab. <strong>Live insertion</strong> requests optional access to all HTTP and HTTPS sites so it can follow the focused editor as you change tabs. The browser can retain that permission after you turn Live insertion off. Revoke it separately in Chrome’s extension site-access settings. Configured services can also request access to their origin.</p>
+<p>To route text, avoid stale writes and protect existing edits, the extension checks the target page URL, tab, document, field label, existing contents (including markup for rich editors) and selection or caret. A page script injected into the supported field's tab handles the contents locally. Password fields are excluded. With Live insertion enabled, evolving speech text can appear in the destination while you are still dictating.</p>
+<p>The extension also offers Read aloud with Simple STT for explicitly selected website text. That selection is passed to the active reader and its chosen speech provider without replacing the draft.</p>
+<p>Text inserted into a website or another application becomes available to that destination and its own storage, autosave and privacy behavior. Stop prevents further capture/live delivery; it cannot recall text already delivered elsewhere.</p>
+<p>See <a href="https://github.com/basedwon/simple-stt/blob/HEAD/docs/extension.md">extension behavior and permissions</a>.</p>
+<h2>Contact, downloads and other network requests</h2>
+<p>When configured, <strong>Contact Us → Send message</strong> submits the name, email address, subject and message you enter to <strong>Web3Forms</strong> for delivery to the project’s support recipient, who can read and respond to the message. This is an intentional external submission. Do not include dictation, passwords or other sensitive material unless you intend to share it in that message. The form is unavailable for sending when its delivery configuration is absent.</p>
+<p><a href="https://web3forms.com/privacy">Web3Forms</a> can process network and browser metadata, submission time and referring URL for delivery, security and spam filtering. Its providers can process this information in multiple countries. Its spam checks can share the sender’s IP and email address with CleanTalk and Akismet. Web3Forms describes three years as its default submission retention period, which can change with form settings. A copy in a recipient’s mailbox has separate retention. Removing a form submission does not recall delivered copies.</p>
+<p>Opening Downloads can query GitHub for public release information. Following project, support or download links contacts those destinations. Loading the hosted web app also requests its files from the hosting service.</p>
+<p>These features are separate from Whistle's local speech processing. External services can receive ordinary connection information, such as an IP address and request headers. The Simple STT client does not determine the logging or retention policies of GitHub, Web3Forms, website hosting, the browser, or your configured speech services. This page makes no blanket zero-network or no-third-party claim.</p>
+<h2>Your controls</h2>
+<ul>
+<li><strong>Stop recording:</strong> use Stop. To withdraw microphone or extension-site access, use your browser's permission controls.</li>
+<li><strong>Export a backup:</strong> open <strong>Settings → General → Export</strong>. This saves the current draft, saved History, settings and correction/vocabulary evidence as <code>simple-stt-workspace.json</code>, without working Undo/Redo, Operations or vocabulary undo snapshots. Large durable backups may use lossless gzip; Import accepts both formats. Session-only connection credentials are not added to the export, but anything you typed or dictated into the workspace can be included.</li>
+<li><strong>Import a backup:</strong> <strong>Settings → General → Import</strong> asks before replacing the current workspace. Keep a backup first if you need the existing work.</li>
+<li><strong>Read History:</strong> saved messages are read-only in the History viewer. Copy or return a message to the draft without altering its original. The viewer does not offer per-message deletion.</li>
+<li><strong>Reset app data:</strong> <strong>Settings → General → Reset database</strong> asks for confirmation, then clears drafts, History, settings and corrections in the selected Simple STT database. A successful reset also clears the current workspace’s browser recovery journals for this origin and profile. Check which storage is selected, particularly when connected to a local service. A reset on a shared database can affect other clients. It does not clear their independent browser recovery copies or the separate Live insertion preference.</li>
+<li><strong>Disconnect a local service:</strong> use <strong>Settings → Local service → Disconnect</strong>. Disconnecting ends that connection; it does not erase the service's database.</li>
+<li><strong>Remove other copies:</strong> manage downloaded backups, generated and recovery WAVs, original audio files and destination-app copies separately. Clear the relevant browser site data to remove local caches and recovery copies. Back up anything you want to keep first. Browser site/extension data and permissions can be managed through browser settings. A database reset is not a promise to erase every browser cache, another origin's store, provider records or messages already submitted to support.</li>
+</ul>
+<p>Saved app data has no general time-based deletion promise: it remains subject to your controls, the selected storage and browser/service behavior. Deleting locally cannot delete copies held by a service or recipient that already received the data. Contact that operator where necessary.</p>
+<h2>Questions and privacy requests</h2>
+<p>Use the contact options on <a href="https://simple-stt.com">simple-stt.com</a> or the <a href="https://github.com/basedwon/simple-stt">Simple STT GitHub project</a>. GitHub issues are public: use them for general questions, and do not post private audio, transcripts, credentials or identifying details there.</p>
+<p>Depending on applicable law, you may have rights to request access, correction, deletion, restriction or portability of personal information, object to certain processing, withdraw consent for future processing or complain to a data protection authority. For support data, use the project’s private contact form where available and identify your request by the reply address and approximate date. Do not include passwords, keys or private transcripts. The project cannot retrieve a browser-only draft from your device. For data handled by a selected speech provider, browser service or other destination, contact that operator as well. Their data-handling practices are outside the control established by the Simple STT client code.</p>
+
+</main></body></html>

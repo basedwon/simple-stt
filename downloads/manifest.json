@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "version": "2.0.0",
+  "repository": "basedwon/simple-stt",
+  "tag": "v2.0.0",
+  "distributions": [
+    {
+      "id": "extension",
+      "file": "simple-stt-extension.zip",
+      "bytes": 158607264,
+      "sha256": "8d93ab081698010488939a437ff2fef2e5c6362759738ede1adf05fefdeb9f43"
+    },
+    {
+      "id": "portable-offline",
+      "file": "simple-stt-offline.html",
+      "bytes": 168772438,
+      "sha256": "a849bfb97a51a3a937328e64027e4ec6c1fc7fa9dbfda8da4a6dae86b114b149"
+    }
+  ],
+  "notices": {
+    "file": "simple-stt-notices.zip",
+    "bytes": 101656,
+    "sha256": "74cbe7cb5e380031cd1c24c403b853c1f003bb2ea3a1e891d0571df118ba7da6"
+  },
+  "extensionProfile": "direct"
+}

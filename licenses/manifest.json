@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "kind": "simple-stt-third-party-licenses",
+  "speech": [
+    {
+      "name": "Cactus-Compute/whistle",
+      "revision": "741118687e1f008f06d1351a402a731274789790",
+      "files": [
+        "whistle.cact"
+      ],
+      "license": "Apache-2.0",
+      "licenseSource": "https://huggingface.co/Cactus-Compute/whistle/resolve/741118687e1f008f06d1351a402a731274789790/LICENSE",
+      "licenseFile": "licenses/Apache-2.0.txt",
+      "licenseBytes": 11358,
+      "licenseSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "separateNotice": "No NOTICE file in pinned recursive repository inventory"
+    },
+    {
+      "name": "Cactus-Compute/needle3",
+      "revision": "d6c7d6a2e9655505e0f8e23339356dd1705900eb",
+      "files": [
+        "wasm/needle.js",
+        "wasm/needle.wasm"
+      ],
+      "license": "Apache-2.0",
+      "licenseSource": "https://huggingface.co/Cactus-Compute/needle3/resolve/d6c7d6a2e9655505e0f8e23339356dd1705900eb/LICENSE",
+      "licenseFile": "licenses/Apache-2.0.txt",
+      "licenseBytes": 11358,
+      "licenseSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "separateNotice": "No NOTICE file in pinned recursive repository inventory"
+    }
+  ],
+  "packages": [
+    {
+      "name": "emlet",
+      "version": "0.1.4",
+      "declaredLicense": "SEE LICENSE IN LICENSE",
+      "repository": "git+https://github.com/basedwon/emlet.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "a43791feb90ec604c15a6dddbba4bf07e7b717582a03da89a4e5fda6ada284e5",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Emlet-LICENSE.txt",
+      "licenseBytes": 2214,
+      "licenseSha256": "c96be7b1f4a8db72af6432c42187e38eadfc7bc0c1519cfe3a7c80ed55287497"
+    },
+    {
+      "name": "@mdi/font",
+      "version": "7.4.47",
+      "declaredLicense": "Apache-2.0",
+      "repository": "https://github.com/Templarian/MaterialDesign-Webfont.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "91e6157d8e1ffc280b698766588e800460b30552b3b8ab4fe6c389dc1455597a",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Pictogrammers-LICENSE.txt",
+      "licenseBytes": 1012,
+      "licenseSha256": "f3bc8715bad84b26396bb42d2abd11f919cf58163be158eab79ecbaabf84cdf2"
+    },
+    {
+      "name": "vue",
+      "version": "3.5.43",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/core.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "b5cbf896563ac8087e8acdfe81ff5155db2eb75aced9725cdc05820be483cdda",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Vue-LICENSE.txt",
+      "licenseBytes": 1091,
+      "licenseSha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    },
+    {
+      "name": "@vue/shared",
+      "version": "3.5.43",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/core.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "d07532b80ccae41694f2dc2f1a66ed598d2be8c96d540b82630e9f40c85b5189",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Vue-LICENSE.txt",
+      "licenseBytes": 1091,
+      "licenseSha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    },
+    {
+      "name": "@vue/reactivity",
+      "version": "3.5.43",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/core.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "6802677cbb164158a6211705d5f9c2b97090da80686721e967208159b593d7ba",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Vue-LICENSE.txt",
+      "licenseBytes": 1091,
+      "licenseSha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    },
+    {
+      "name": "@vue/runtime-core",
+      "version": "3.5.43",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/core.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "5305e8a668b201b4726126f2a7815696ea41915ecb478b96f96f42cca0b5854c",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Vue-LICENSE.txt",
+      "licenseBytes": 1091,
+      "licenseSha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    },
+    {
+      "name": "@vue/runtime-dom",
+      "version": "3.5.43",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/core.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "abfce0719cb6a045568c5aaf803209b79809c0945e32b3363ecc9100d869a6ac",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Vue-LICENSE.txt",
+      "licenseBytes": 1091,
+      "licenseSha256": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    },
+    {
+      "name": "pinia",
+      "version": "3.0.4",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuejs/pinia.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "0a7d723e10de79861dee26bd2d60a10cf124e9c01ba3410094ec8a7bb858f1b7",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Pinia-LICENSE.txt",
+      "licenseBytes": 1100,
+      "licenseSha256": "91a2845c4db44e7497b514b98634a674c737986ad0db81599307cf733bf850b2"
+    },
+    {
+      "name": "vuetify",
+      "version": "4.2.1",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuetifyjs/vuetify.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "646685a9fc69da1288c46b346675abf052d26effb05e82659ad7a836f1720824",
+      "licenseSourceFile": "LICENSE.md",
+      "licenseFile": "licenses/Vuetify-LICENSE.txt",
+      "licenseBytes": 1083,
+      "licenseSha256": "70bfef859a7eed41e630a7257ee3772cd98345d21219e3ae3c3e75f91ff55e9c"
+    },
+    {
+      "name": "@vuetify/v0",
+      "version": "1.4.0",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vuetifyjs/0.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "29a45e0568c46f1bf6e08008ffe4dbe00c95a48ac2e4be663d3b58800c053bf1",
+      "licenseSourceFile": "LICENSE.md",
+      "licenseFile": "licenses/Vuetify-LICENSE.txt",
+      "licenseBytes": 1083,
+      "licenseSha256": "70bfef859a7eed41e630a7257ee3772cd98345d21219e3ae3c3e75f91ff55e9c"
+    },
+    {
+      "name": "events",
+      "version": "3.3.0",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/Gozala/events.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "878ad3687fef7efe3757c1872a3af998c95197129a7445d632486a9591ee542e",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/events-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "631987b7616a325a5b97566c232418481ddf7dbb5ecadefb991e791876cc2599"
+    },
+    {
+      "name": "levelplane",
+      "version": "0.1.1",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/basedwon/levelplane.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "9a5050f663d827949bcd9ee591589e38a76cdba03b3321212fcc1ab28260a563",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Levelplane-LICENSE.txt",
+      "licenseBytes": 1060,
+      "licenseSha256": "3167402dab3d353726f614c4ce12d4989b748850bd1cf9dc0635a8b186209ffe"
+    },
+    {
+      "name": "level",
+      "version": "8.0.1",
+      "declaredLicense": "MIT",
+      "repository": "https://github.com/Level/level.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "3744443d1392cc09279749bee5cc85c4df111762b9d4309144e7426b121d6c30",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/level-LICENSE.txt",
+      "licenseBytes": 1105,
+      "licenseSha256": "c25ec6c370a13badde91942174d6be0e9fb79f027db0901b9470c6b7915bd7ab"
+    },
+    {
+      "name": "abstract-level",
+      "version": "1.0.4",
+      "declaredLicense": "MIT",
+      "repository": "https://github.com/Level/abstract-level.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "01242c4e2048a204a45083c7444b26112aaf498bd939b2bd4db37a49aaeb100b",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/abstract-level-LICENSE.txt",
+      "licenseBytes": 1114,
+      "licenseSha256": "138695b014f29b8f907b154feee0fda80545eb8fe7907d92b80db3f3271e21a3"
+    },
+    {
+      "name": "browser-level",
+      "version": "1.0.1",
+      "declaredLicense": "MIT",
+      "repository": "https://github.com/Level/browser-level.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "01ffe16e51b314f52ac27ac639961e6cbd0a7fb2bd4ed86c9519cf0cfb1267e0",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/browser-level-LICENSE.txt",
+      "licenseBytes": 1105,
+      "licenseSha256": "ea30a3fe6a39dc1944d8da8ec881eb7f71c22e32c8f4ecdd3afb5455c330a7b1"
+    },
+    {
+      "name": "buffer",
+      "version": "6.0.3",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/feross/buffer.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "5b105ac0abbf5985cbe62ad28a34032d85c7ef623e0eb01f39441b0feb419004",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/buffer-LICENSE.txt",
+      "licenseBytes": 1106,
+      "licenseSha256": "06bafa45fdad2579ba0e43b0c9b2c6290287c99c4203c300254a462b38a307f6"
+    },
+    {
+      "name": "base64-js",
+      "version": "1.5.1",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/beatgammit/base64-js.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "9758f3ab8c45e07bb9a368e32f9a8b3729623bbf47cbbb205b32d674ab2a91f0",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/base64-js-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1"
+    },
+    {
+      "name": "ieee754",
+      "version": "1.2.1",
+      "declaredLicense": "BSD-3-Clause",
+      "repository": "git://github.com/feross/ieee754.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "a8004b9c8dffe2e1b01a058ecf968a5d50beabcabc43cc98c655184ba6afc050",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/ieee754-LICENSE.txt",
+      "licenseBytes": 1465,
+      "licenseSha256": "18d45466ba3253deae04667e267a91ea8de8548f18c1125264d1c9db28194cc1"
+    },
+    {
+      "name": "catering",
+      "version": "2.1.1",
+      "declaredLicense": "MIT",
+      "repository": "vweevers/catering",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "e95c13eb8bdb9e634de5c789469eb425f166d206d6e9694ba22c3d87dafa3bdf",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/catering-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "094c2426f07a26cf969cd52a5ebe13a142193edaae17cb24912ad77284facf2b"
+    },
+    {
+      "name": "is-buffer",
+      "version": "2.0.5",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/feross/is-buffer.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "79325587cb7a4e56a8bb43343b6cc98ebed94f36f79ec9f10baad9deef52bfda",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/is-buffer-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "c7cc929b57080f4b9d0c6cf57669f0463fc5b39906344dfc8d3bc43426b30eac"
+    },
+    {
+      "name": "level-supports",
+      "version": "4.0.1",
+      "declaredLicense": "MIT",
+      "repository": "https://github.com/Level/supports.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "9439f3542546a518d5e3d2160300ae9c8e7baa4fc7004e3179545b00084a9a52",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/level-supports-LICENSE.txt",
+      "licenseBytes": 1092,
+      "licenseSha256": "1ce1a8b4e4635a5094bab17856d4c3f149242c1c03d0726bf7123c8a220a7761"
+    },
+    {
+      "name": "level-transcoder",
+      "version": "1.0.1",
+      "declaredLicense": "MIT",
+      "repository": "Level/transcoder",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "84aaba1f3d5d18bd11be33a3e8cd81e8ea983f69e85bfe06f3a8fb5baa900db2",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/level-transcoder-LICENSE.txt",
+      "licenseBytes": 1119,
+      "licenseSha256": "d115d59e1e71a0baa759626119e614fc56ce3ec6759e773b5c7bd0dd69bf028c"
+    },
+    {
+      "name": "module-error",
+      "version": "1.0.2",
+      "declaredLicense": "MIT",
+      "repository": "vweevers/module-error",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "c6a284e744ee2286d321d0d2494e34e19ccabb028ce73ee5aa487a64a386de07",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/module-error-LICENSE.txt",
+      "licenseBytes": 1067,
+      "licenseSha256": "799c8f7c27ed59e58938c1d641d8a51189eae79bca7edb8d9f31ff26a23f97f8"
+    },
+    {
+      "name": "queue-microtask",
+      "version": "1.2.3",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/feross/queue-microtask.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "e6d153dda4c9aee863e7d8cc59419d4eb94b9829277cda9289a40f96efb36c11",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/queue-microtask-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "d4c2065e2b936e62a4eb400efb4576edec9ca1388a9f78aa288e147275e7bc8b"
+    },
+    {
+      "name": "run-parallel-limit",
+      "version": "1.1.0",
+      "declaredLicense": "MIT",
+      "repository": "git://github.com/feross/run-parallel-limit.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "05878a55937d28caafc67376c4ee82810df982b602bbfaec449f1df1c5486f65",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/run-parallel-limit-LICENSE.txt",
+      "licenseBytes": 1081,
+      "licenseSha256": "d4c2065e2b936e62a4eb400efb4576edec9ca1388a9f78aa288e147275e7bc8b"
+    },
+    {
+      "name": "notepack.io",
+      "version": "3.0.1",
+      "declaredLicense": "MIT",
+      "repository": "https://github.com/darrachequesne/notepack.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "23bfe384101324e61ffb03b0edc5a544ffecacb4451d47595364db085354c64d",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/notepack.io-LICENSE.txt",
+      "licenseBytes": 1067,
+      "licenseSha256": "818e9985b230abd1ed686e2918e9cd6ab68a42a2850fc1884b7fde3e8301fff3"
+    },
+    {
+      "name": "vite",
+      "version": "5.4.21",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/vitejs/vite.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "e9802045cdc313b6da55ec2e2dd79312074645816089d64f6021f567c10c0a03",
+      "licenseSourceFile": "LICENSE.md",
+      "licenseFile": "licenses/Vite-LICENSE.md",
+      "licenseBytes": 162419,
+      "licenseSha256": "04d9940b3b8b372bff74437c3b153eda8a89642669c4209a4f67135eb3132bc9"
+    },
+    {
+      "name": "@noble/ciphers",
+      "version": "1.3.0",
+      "declaredLicense": "MIT",
+      "repository": "git+https://github.com/paulmillr/noble-ciphers.git",
+      "evidence": "Installed package manifest and unchanged license file",
+      "packageManifestSha256": "d4fd92770dc4d2af454902aaea3e16f053e6f8b48ad2d95c016c662a5f1be2d4",
+      "licenseSourceFile": "LICENSE",
+      "licenseFile": "licenses/Noble-Ciphers-LICENSE.txt",
+      "licenseBytes": 1161,
+      "licenseSha256": "f36671a5487c9c5050efacb58011c37c24c55a889803cb036cf9d9a6347c1e2d"
+    }
+  ],
+  "kokoro": {
+    "model": {
+      "name": "onnx-community/Kokoro-82M-v1.0-ONNX",
+      "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231",
+      "license": "Apache-2.0",
+      "licenseSource": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/blob/1939ad2a8e416c0acfeecc08a694d14ef25f2231/README.md",
+      "licenseFile": {
+        "file": "licenses/Apache-2.0.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "assets": [
+        {
+          "name": "af_bella.bin",
+          "bytes": 522240,
+          "sha256": "f69d836209b78eb8c66e75e3cda491e26ea838a3674257e9d4e5703cbaf55c8b"
+        },
+        {
+          "name": "af_heart.bin",
+          "bytes": 522240,
+          "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+        },
+        {
+          "name": "am_adam.bin",
+          "bytes": 522240,
+          "sha256": "162b035ed91cfc48b6046982184c645f72edcdd1b82843347f605d7bf7b15716"
+        },
+        {
+          "name": "bf_emma.bin",
+          "bytes": 522240,
+          "sha256": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73"
+        },
+        {
+          "name": "model_quantized.onnx",
+          "bytes": 92361116,
+          "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"
+        },
+        {
+          "name": "tokenizer.json",
+          "bytes": 3497,
+          "sha256": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34"
+        },
+        {
+          "name": "bart-gb.bin",
+          "bytes": 3006204,
+          "sha256": "7034427ecff2e007a054320495c31dcd73be7b6dada638fa39dba01cffeddcbc"
+        },
+        {
+          "name": "bart-us.bin",
+          "bytes": 3006204,
+          "sha256": "72114ec5a38b196b488b452ab2bb5d184ccf45b12b5582b996c723ce2e599e6c"
+        }
+      ]
+    },
+    "phonemizer": {
+      "name": "misaki-js",
+      "version": "0.2.0",
+      "revision": "77b3faf88db8938089e4860adf46f9dad413541c",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/CrealikaCom/misaki-js",
+      "packageIntegrity": "sha512-87ueVp5Fn3quKG8dPrXWbfP9RI6sh16phJz1UBSS8tcx7JZr6h/EciayxP0MF5J6Pyfx9mCzcp/CIJZ33LQu0w==",
+      "files": [
+        {
+          "file": "licenses/Misaki-JS-LICENSE.txt",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "file": "licenses/Misaki-JS-NOTICE.txt",
+          "bytes": 1008,
+          "sha256": "b5957c69286cdb191947c6a7ea232e9e886e1182950f76641fdfa5c1903c2a89"
+        },
+        {
+          "file": "licenses/Misaki-JS-ThirdPartyNotices.md",
+          "bytes": 1777,
+          "sha256": "5404c39faf03035f6fb90bd98df73bca7df9dbb944818af52762b57bc0e8dc39"
+        },
+        {
+          "file": "licenses/Misaki-JS-spaCy-LICENSE.txt",
+          "bytes": 1128,
+          "sha256": "3f4378e67708fecacd3e27651c8bc0f977cf20789e19da0d81a2840e7cf573a2"
+        }
+      ],
+      "evidence": "Selected English JavaScript, lexicons, weights and notices matched the pinned Git source byte-for-byte; no Spanish path or eSpeak dependency shipped."
+    }
+  },
+  "piper": {
+    "name": "Piper en_US-ljspeech-medium",
+    "modelAuthor": "Bryce Beattie",
+    "modelLicense": "Public domain per model author",
+    "licenseSource": "https://brycebeattie.com/files/tts/",
+    "datasetSource": "https://keithito.com/LJ-Speech-Dataset/",
+    "modelCardSource": "https://huggingface.co/rhasspy/piper-voices/blob/bae641dcb5a608cff81ccaf7ff018baaca1a33e1/en/en_US/ljspeech/medium/MODEL_CARD",
+    "modelCard": {
+      "file": "licenses/Piper-LJSpeech-MODEL_CARD.txt",
+      "bytes": 517,
+      "sha256": "fbee1529c89d36b3fe76d7e9f3f832dce17f44900a52d76a9bda735654766b4d"
+    },
+    "archiveUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ljspeech-medium.tar.bz2",
+    "archiveSha256": "3dfb4b759d8be032a4903a9538d128b0fda2a06ab1de6cbc2d93a97e2dd83dba",
+    "assets": [
+      {
+        "name": "en_US-ljspeech-medium.onnx",
+        "bytes": 63531507,
+        "sha256": "8ceba58a4b540d4e7e7e24ad079cf0d92762a4fd334e059f12940787c6c37b3d"
+      },
+      {
+        "name": "tokens.txt",
+        "bytes": 940,
+        "sha256": "ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d"
+      }
+    ],
+    "optionalServerPhonemizer": {
+      "name": "piper-phonemize",
+      "version": "1.5.9",
+      "distribution": "Separate local service download",
+      "evidence": "Installed CPython 3.12 Linux x86-64 wheel metadata and RECORD",
+      "wheelUrl": "https://github.com/csukuangfj/piper-phonemize/releases/download/v1.5.9/piper_phonemize-1.5.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheelSha256": "1b2c95c6c98abb54e7388b8daa4bc41ab6e06fcad1e6f349342de07a87f780aa",
+      "licenseSourceFile": "piper_phonemize-1.5.9.dist-info/licenses/LICENSE.md",
+      "licenseFile": {
+        "file": "licenses/Piper-Phonemize-GPL-3.0.txt",
+        "bytes": 35147,
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+      }
+    }
+  },
+  "silero": {
+    "name": "Silero VAD v5 and ONNX Runtime Web",
+    "packages": [
+      {
+        "url": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.22.0.tgz",
+        "integrity": "sha512-Ud/+EBo6mhuaQWt/OjaOk0iNWjXqJoeeMFr6xQEERZdIZH2OWpGzuujz7lfuOBjUa6TEE/sc4nb7Da5dNL34fg=="
+      },
+      {
+        "url": "https://registry.npmjs.org/@ricky0123/vad-web/-/vad-web-0.0.31.tgz",
+        "integrity": "sha512-ePVq8TvB21sdHSxVMZOEIf9JVa7MAYpaIaNXeGgsPOiMCN8xbPCdF2LS5aYj7VRR3ZxzutedgV9ZplV65IA1Fg=="
+      }
+    ],
+    "files": [
+      {
+        "file": "licenses/Silero-VAD-LICENSE.txt",
+        "bytes": 1075,
+        "sha256": "2e63e9a38b6e8fc0c7bc37ce174caca1862870856c6daf5697cfb785e925520b"
+      },
+      {
+        "file": "licenses/ONNX-Runtime-LICENSE.txt",
+        "bytes": 1073,
+        "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+      },
+      {
+        "file": "licenses/ONNX-Runtime-ThirdPartyNotices.txt",
+        "bytes": 326866,
+        "sha256": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc"
+      }
+    ],
+    "assets": [
+      {
+        "name": "ort.wasm.min.mjs",
+        "bytes": 48259,
+        "sha256": "6ef726f355b791129f7ddf3f62e7877a16b9b777abe87004b8ab306e6b9cf265"
+      },
+      {
+        "name": "ort-wasm-simd-threaded.mjs",
+        "bytes": 20856,
+        "sha256": "30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8"
+      },
+      {
+        "name": "ort-wasm-simd-threaded.wasm",
+        "bytes": 11210254,
+        "sha256": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4"
+      },
+      {
+        "name": "silero_vad_v5.onnx",
+        "bytes": 2327524,
+        "sha256": "2623a2953f6ff3d2c1e61740c6cdb7168133479b267dfef114a4a3cc5bdd788f"
+      }
+    ]
+  }
+}
