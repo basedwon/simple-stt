@@ -1,12 +1,12 @@
 {
   "schema": 2,
   "kind": "simple-stt-web-release",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "repository": "basedwon/simple-stt",
-  "tag": "v2.0.0",
+  "tag": "v2.0.1",
   "source": {
     "kind": "git",
-    "head": "b85897cdce5c38f9ab8e19ccd8fc783bb8c7ccbe",
+    "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
     "changes": "",
     "changedFiles": [],
     "files": [
@@ -232,8 +232,8 @@
       },
       {
         "file": "adapters/recognition/whistle/cache.js",
-        "bytes": 4226,
-        "sha256": "56944e0cd750f573f6630d7860d067559e2977687f911aeb3422a8064d7b5b9a"
+        "bytes": 4516,
+        "sha256": "1fabf7ef1c9397653b76f3430dea906225e83323cc1fdfe07621ebcf81681617"
       },
       {
         "file": "adapters/recognition/whistle/capture.js",
@@ -428,7 +428,7 @@
       {
         "file": "apps/extension/manifest.json",
         "bytes": 2213,
-        "sha256": "3afb6470c20f45fd4cbe05d82780cf461b54c01d910b569f45d917c097fc20a3"
+        "sha256": "bd88b2c9c40fbd96b32f89863d5ed854ddb68486ef42ce04c13f045310041843"
       },
       {
         "file": "apps/extension/navigation.mjs",
@@ -1202,8 +1202,8 @@
       },
       {
         "file": "lib/editor/shortcuts.js",
-        "bytes": 8971,
-        "sha256": "d35aad351ae0eb2a23eaf43908abdcb1af1fca2b5374b1951822f46014040d3b"
+        "bytes": 8983,
+        "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
       },
       {
         "file": "lib/editor/workspace-editor.js",
@@ -1242,8 +1242,8 @@
       },
       {
         "file": "lib/runtime/browser-runtime.js",
-        "bytes": 20038,
-        "sha256": "10f62564a34b1fd0884a2ec2cd8ba3a719e90e7d86137c0b4bae406428317f3d"
+        "bytes": 20305,
+        "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
       },
       {
         "file": "lib/runtime/browser-storage.js",
@@ -1252,13 +1252,13 @@
       },
       {
         "file": "lib/runtime/create-simple-stt.js",
-        "bytes": 11454,
-        "sha256": "0e3946a23bc994d96e036136c21e3e50f7a0a7df6b8994a947c759e678a1d37e"
+        "bytes": 11591,
+        "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
       },
       {
         "file": "lib/runtime/create-workspace.js",
-        "bytes": 19570,
-        "sha256": "a832613695981c801fb2c74b6ecfd8d8979ffc0d111be62e6adb3229d4421de2"
+        "bytes": 19678,
+        "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
       },
       {
         "file": "lib/runtime/delivery.js",
@@ -1748,7 +1748,7 @@
       {
         "file": "package.json",
         "bytes": 5408,
-        "sha256": "e472d3055a37f43702fb671cfded195c565af992240feca498da81ef934f0815"
+        "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
       },
       {
         "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -1893,7 +1893,7 @@
       {
         "file": "packages/daemon/package.json",
         "bytes": 824,
-        "sha256": "51fb3e2b8141e8d94a229d40de8b0317243864788f9f9d39e94d1869ded2479f"
+        "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
       },
       {
         "file": "packages/daemon/README.md",
@@ -2048,12 +2048,12 @@
       {
         "file": "public/package.json",
         "bytes": 884,
-        "sha256": "e6d12d008109cc9cb08768fa1eb1e394cae8660cdfbcfd45f250cc7e22edc402"
+        "sha256": "face188dc8d5eca3adbb564fc9ed8ded6025333ce672665e339f1bc644cc1e66"
       },
       {
         "file": "public/README.md",
-        "bytes": 14885,
-        "sha256": "fec2e0d53df51f9380201237a002f46fee14886578c91afb0e3d997f16b1cf4c"
+        "bytes": 14961,
+        "sha256": "69cede997a145ae3e9dbc05e27a248a384e9771b2555d70708589dea8b54b1b8"
       },
       {
         "file": "scripts/build-daemon.cjs",
@@ -2264,6 +2264,11 @@
         "file": "test/integration/browser-help-release.cjs",
         "bytes": 7515,
         "sha256": "021ce238dce0e2fbaf6a71b9b4dbf7f2e5497f70f4e94b742aa502cabc8039f6"
+      },
+      {
+        "file": "test/integration/browser-hosted-whistle.cjs",
+        "bytes": 4034,
+        "sha256": "5ba102050196dcdac1cde2307637c7195dc78800410cedd35d98ca44ee3d1e42"
       },
       {
         "file": "test/integration/browser-portable-piper.cjs",
@@ -2512,8 +2517,8 @@
       },
       {
         "file": "test/integration/sdk.browser-composition.test.mjs",
-        "bytes": 8100,
-        "sha256": "f9d79766121e39977c08827e7173bd77937120e5ab2c1196365fd5a9421ca702"
+        "bytes": 9328,
+        "sha256": "255e6e0c00130751f3b620836f277068a0dc9de2f626a1cca19a152931854bfc"
       },
       {
         "file": "test/integration/sdk.capture-intent.test.mjs",
@@ -3252,8 +3257,8 @@
       },
       {
         "file": "test/unit/whistle-cache.test.cjs",
-        "bytes": 4887,
-        "sha256": "f301e354af612c1bb97c45530a88dca103fb9fd4ac4fe201019e1234340e51b4"
+        "bytes": 6241,
+        "sha256": "9885aff81de324ca77ccc9205c62a4dfa6ad7ce0c8d7a61507131546903df93b"
       },
       {
         "file": "test/unit/whistle-capture.test.cjs",
@@ -3297,10 +3302,10 @@
   "storeUpload": null,
   "sourceRole": "export-checkout",
   "build": {
-    "mode": "existing-artifacts",
+    "mode": "rebuilt-in-this-command",
     "portableSource": {
       "kind": "git",
-      "head": "2713917de3ce9edc5b8ef008f1ae9e3b28c2495f",
+      "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
       "changes": "",
       "changedFiles": [],
       "files": [
@@ -3526,8 +3531,8 @@
         },
         {
           "file": "adapters/recognition/whistle/cache.js",
-          "bytes": 4226,
-          "sha256": "56944e0cd750f573f6630d7860d067559e2977687f911aeb3422a8064d7b5b9a"
+          "bytes": 4516,
+          "sha256": "1fabf7ef1c9397653b76f3430dea906225e83323cc1fdfe07621ebcf81681617"
         },
         {
           "file": "adapters/recognition/whistle/capture.js",
@@ -4141,8 +4146,8 @@
         },
         {
           "file": "lib/editor/shortcuts.js",
-          "bytes": 8971,
-          "sha256": "d35aad351ae0eb2a23eaf43908abdcb1af1fca2b5374b1951822f46014040d3b"
+          "bytes": 8983,
+          "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
         },
         {
           "file": "lib/editor/workspace-editor.js",
@@ -4181,8 +4186,8 @@
         },
         {
           "file": "lib/runtime/browser-runtime.js",
-          "bytes": 20038,
-          "sha256": "10f62564a34b1fd0884a2ec2cd8ba3a719e90e7d86137c0b4bae406428317f3d"
+          "bytes": 20305,
+          "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
         },
         {
           "file": "lib/runtime/browser-storage.js",
@@ -4191,13 +4196,13 @@
         },
         {
           "file": "lib/runtime/create-simple-stt.js",
-          "bytes": 11454,
-          "sha256": "0e3946a23bc994d96e036136c21e3e50f7a0a7df6b8994a947c759e678a1d37e"
+          "bytes": 11591,
+          "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
         },
         {
           "file": "lib/runtime/create-workspace.js",
-          "bytes": 19570,
-          "sha256": "a832613695981c801fb2c74b6ecfd8d8979ffc0d111be62e6adb3229d4421de2"
+          "bytes": 19678,
+          "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
         },
         {
           "file": "lib/runtime/delivery.js",
@@ -4687,7 +4692,7 @@
         {
           "file": "package.json",
           "bytes": 5408,
-          "sha256": "e472d3055a37f43702fb671cfded195c565af992240feca498da81ef934f0815"
+          "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
         },
         {
           "file": "public/docs/privacy.md",
@@ -4726,7 +4731,7 @@
     {
       "file": ".simple-stt-web.json",
       "bytes": 12157,
-      "sha256": "8b2d467516ed1ae1ae6db1812bd8878a32571395721a22d3e21f783b82bfc80e"
+      "sha256": "d528dea6735b2b342ca0f6f25fa1bdacc4e5c47deef283eae172c3178aaad1bf"
     },
     {
       "file": "LICENSE",
@@ -4779,9 +4784,9 @@
       "sha256": "f31bee6142a9952321f8de528d8673e64f6ce4c02b26f0b13494d8ee086bb66a"
     },
     {
-      "file": "assets/web-Ce5dvBKP.js",
-      "bytes": 1410447,
-      "sha256": "bcc14abfcf711bc003f068a1cf1246a1b1b3b869ab628e6d6ffa184793b9f607"
+      "file": "assets/web-BGsYi6RH.js",
+      "bytes": 1410861,
+      "sha256": "ae401bd2252cfd5b9bea7ca39a65a15be39e89c6a1359412535e0241c0fde772"
     },
     {
       "file": "assets/web-DBrl6sWz.css",
@@ -4794,19 +4799,19 @@
       "sha256": "f16d638a305c630caad5e944e01a384ca7f831e284628ccdd4181f4536bdab6b"
     },
     {
-      "file": "assets/worker-ChkwLRO1.js",
-      "bytes": 11062,
-      "sha256": "15f67cfe0f898cb2308f0ff8e74186c5e7c83185fb21c2ae91a159e908abaea6"
-    },
-    {
       "file": "assets/worker-DQNqUr-F.js",
       "bytes": 1984,
       "sha256": "fb1b782e18e6271b9abcdac52ed0293a750a3d6f9dbcc83372c8d4633d563386"
     },
     {
+      "file": "assets/worker-DfrH86BY.js",
+      "bytes": 11147,
+      "sha256": "fb41152897c8577a6090d35dde44c5651a18629219728fee81e95bd93b2a490c"
+    },
+    {
       "file": "downloads/manifest.json",
       "bytes": 699,
-      "sha256": "cfd0023499abfd16dd78df04429e9cac86ef4e54446dadd157b224cf29ab8808"
+      "sha256": "969edd6416aea137c82589cb7d14dede4866a5daf15676dcd5a0104e75b0992c"
     },
     {
       "file": "favicon-16x16.png",
@@ -4846,7 +4851,7 @@
     {
       "file": "index.html",
       "bytes": 4882,
-      "sha256": "bea8af78a4262a8a92676fcd75527d76d3117ade24af3b68bdb9a741e5d535ab"
+      "sha256": "59b889dc34566f69884e49da2722d9ae23fd5424f958c64b65eaada27599ae28"
     },
     {
       "file": "licenses/Apache-2.0.txt",
@@ -5386,21 +5391,21 @@
     {
       "file": "sw.js",
       "bytes": 13146,
-      "sha256": "e152e1363fe81f5cfe35653b8a24b0d92db56ff977b455765c72526d403223f7"
+      "sha256": "30154e834db7503d17a44166ee874a4cdcb65f987ef3bc5971aa01b63a1fbe86"
     }
   ],
   "distributions": [
     {
       "id": "extension",
       "file": "simple-stt-extension.zip",
-      "bytes": 158607264,
-      "sha256": "8d93ab081698010488939a437ff2fef2e5c6362759738ede1adf05fefdeb9f43"
+      "bytes": 158607408,
+      "sha256": "5e73e87edacbb3f79f7e54d9a0a4bfc5a4c461851a2c02935d3a7497e56e40a5"
     },
     {
       "id": "portable-offline",
       "file": "simple-stt-offline.html",
-      "bytes": 168772438,
-      "sha256": "a849bfb97a51a3a937328e64027e4ec6c1fc7fa9dbfda8da4a6dae86b114b149"
+      "bytes": 168773157,
+      "sha256": "967436efa0229c7608ac55e11439067ab20d4d20795de7e03868fbda6fc3dd0b"
     }
   ],
   "notices": {
@@ -5408,5 +5413,5 @@
     "bytes": 101656,
     "sha256": "74cbe7cb5e380031cd1c24c403b853c1f003bb2ea3a1e891d0571df118ba7da6"
   },
-  "bytes": 227703591
+  "bytes": 227704090
 }
