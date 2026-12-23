@@ -1,12 +1,12 @@
 {
   "schema": 2,
   "kind": "simple-stt-web-release",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "repository": "basedwon/simple-stt",
-  "tag": "v2.0.1",
+  "tag": "v2.0.2",
   "source": {
     "kind": "git",
-    "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
+    "head": "ea159de8bcce0e975bb8a1b32f0cd364cfe6ae4a",
     "changes": "",
     "changedFiles": [],
     "files": [
@@ -428,7 +428,7 @@
       {
         "file": "apps/extension/manifest.json",
         "bytes": 2213,
-        "sha256": "bd88b2c9c40fbd96b32f89863d5ed854ddb68486ef42ce04c13f045310041843"
+        "sha256": "46937395df88828e0882bf4991092894eeb76059cd4be116a72677beb2561681"
       },
       {
         "file": "apps/extension/navigation.mjs",
@@ -977,8 +977,8 @@
       },
       {
         "file": "docs/contact.md",
-        "bytes": 3105,
-        "sha256": "e3831cbe569801610af3ce02d81afcddeeddd0e50504346186951b20d08667f6"
+        "bytes": 3255,
+        "sha256": "9fe3f991250d9ae9ffb9acd0a57b6783080de315d5c1379b231c95e5c17cab57"
       },
       {
         "file": "docs/corrections.md",
@@ -1447,8 +1447,8 @@
       },
       {
         "file": "lib/ui/components/dialogs/AboutDialog.vue",
-        "bytes": 2449,
-        "sha256": "c027aa2fddafcbdfa6a6d96594dcf6c6f653620c2089ec3e6197445010f212ba"
+        "bytes": 2338,
+        "sha256": "21ee966e8b4f3a005430e7bdf746aa054bd4995f4e78a6cde5dde906565d554e"
       },
       {
         "file": "lib/ui/components/dialogs/AudioExportDialog.vue",
@@ -1527,13 +1527,13 @@
       },
       {
         "file": "lib/ui/components/pages/AboutPage.vue",
-        "bytes": 11142,
-        "sha256": "4259e17fe531bb330398bb3ed726f9378ebeb3bddf17b8d9df9f5effb21b214c"
+        "bytes": 11468,
+        "sha256": "e60038cd6f79d4c1d1bbd3705be2de6c014a5726b5eaf0da2065b30dadf8a901"
       },
       {
         "file": "lib/ui/components/pages/ContactDialog.vue",
-        "bytes": 7445,
-        "sha256": "ca236eb4e4c4655dd7def23dfc5e45ddcb1de9ce8f1753b5ea94a9703662084a"
+        "bytes": 7675,
+        "sha256": "9b43a8cc81e7504ac300a4d763ddc7c37d76be890e3c7b9c0c151494697d9838"
       },
       {
         "file": "lib/ui/components/pages/DownloadPage.vue",
@@ -1748,7 +1748,7 @@
       {
         "file": "package.json",
         "bytes": 5408,
-        "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
+        "sha256": "b789be1f51799706dd94ea11b1e782f45baac5683e12208df7e99e00249b17ed"
       },
       {
         "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -1893,7 +1893,7 @@
       {
         "file": "packages/daemon/package.json",
         "bytes": 824,
-        "sha256": "4a87b1872569843b1622b047f645b2f5214f3a174560fb93997c3c367796d4af"
+        "sha256": "2832533dfeab452c2837d67e3fe9e3c6ecb518ba0b34a8ce1cab198165aee8b0"
       },
       {
         "file": "packages/daemon/README.md",
@@ -2048,7 +2048,7 @@
       {
         "file": "public/package.json",
         "bytes": 884,
-        "sha256": "face188dc8d5eca3adbb564fc9ed8ded6025333ce672665e339f1bc644cc1e66"
+        "sha256": "8e1e03336835fa963b6fa7aeb12b7623dc036bfdcbf7d53f5e9292830ab921c6"
       },
       {
         "file": "public/README.md",
@@ -2147,8 +2147,8 @@
       },
       {
         "file": "scripts/release-web.cjs",
-        "bytes": 17600,
-        "sha256": "13eb464e0c8d8ee8d3e225c43a59256fb63e1c9ae5745a3f9c5fcf6890012107"
+        "bytes": 18930,
+        "sha256": "1ba255550740d5e25289874bdddd53f52e7655b252918116e458744f9994bd28"
       },
       {
         "file": "scripts/sherpa-local.py",
@@ -2259,6 +2259,11 @@
         "file": "test/fixtures/windows-target/user32.c",
         "bytes": 2220,
         "sha256": "8b43d9ebfdc4c74f36f22e1b250d393189690aa8e591479f1f72e0f7e6a2d0a8"
+      },
+      {
+        "file": "test/integration/browser-contact-release.cjs",
+        "bytes": 4820,
+        "sha256": "46d7e585e5ac477245b0f416ecd4d0feb1e5d0cf6ae0b785d573b02294739551"
       },
       {
         "file": "test/integration/browser-help-release.cjs",
@@ -2607,8 +2612,8 @@
       },
       {
         "file": "test/integration/web-release.test.cjs",
-        "bytes": 22518,
-        "sha256": "677d8f114d70356d25dacc94fec83c26c61e47259c6c25b55f9e1475732160ed"
+        "bytes": 23410,
+        "sha256": "67a1b6ddf0e9ea8ce87b083cc586cbe43a1d2e2b5f17657f78ce603b81124920"
       },
       {
         "file": "test/integration/whistle-assets.test.cjs",
@@ -3062,8 +3067,8 @@
       },
       {
         "file": "test/unit/ui.contact.test.mjs",
-        "bytes": 5854,
-        "sha256": "42db8480992a9f586067de6766cddb33d515d5139a9738f1f7fee742dc09218e"
+        "bytes": 5964,
+        "sha256": "f1f629587f264e08e83ce9f9e1600f8fbe38963c31a089270a47fd1ee420b2dd"
       },
       {
         "file": "test/unit/ui.demo-reader.test.mjs",
@@ -3077,8 +3082,8 @@
       },
       {
         "file": "test/unit/ui.dialog-responsive.test.mjs",
-        "bytes": 14588,
-        "sha256": "d466f34d6f8487fe7291cf8f2612672ffa77ba063480a1285dd6263f6ea9b3df"
+        "bytes": 14634,
+        "sha256": "ebbbe63a372e6dcab24cfa641d204227c6e26fea2b1896006138585d9c392abd"
       },
       {
         "file": "test/unit/ui.editor-selection.test.mjs",
@@ -3305,7 +3310,7 @@
     "mode": "rebuilt-in-this-command",
     "portableSource": {
       "kind": "git",
-      "head": "b5ef88a826808b91ddbcf5e85fb678bd95b4a8e2",
+      "head": "ea159de8bcce0e975bb8a1b32f0cd364cfe6ae4a",
       "changes": "",
       "changedFiles": [],
       "files": [
@@ -4391,8 +4396,8 @@
         },
         {
           "file": "lib/ui/components/dialogs/AboutDialog.vue",
-          "bytes": 2449,
-          "sha256": "c027aa2fddafcbdfa6a6d96594dcf6c6f653620c2089ec3e6197445010f212ba"
+          "bytes": 2338,
+          "sha256": "21ee966e8b4f3a005430e7bdf746aa054bd4995f4e78a6cde5dde906565d554e"
         },
         {
           "file": "lib/ui/components/dialogs/AudioExportDialog.vue",
@@ -4471,13 +4476,13 @@
         },
         {
           "file": "lib/ui/components/pages/AboutPage.vue",
-          "bytes": 11142,
-          "sha256": "4259e17fe531bb330398bb3ed726f9378ebeb3bddf17b8d9df9f5effb21b214c"
+          "bytes": 11468,
+          "sha256": "e60038cd6f79d4c1d1bbd3705be2de6c014a5726b5eaf0da2065b30dadf8a901"
         },
         {
           "file": "lib/ui/components/pages/ContactDialog.vue",
-          "bytes": 7445,
-          "sha256": "ca236eb4e4c4655dd7def23dfc5e45ddcb1de9ce8f1753b5ea94a9703662084a"
+          "bytes": 7675,
+          "sha256": "9b43a8cc81e7504ac300a4d763ddc7c37d76be890e3c7b9c0c151494697d9838"
         },
         {
           "file": "lib/ui/components/pages/DownloadPage.vue",
@@ -4692,7 +4697,7 @@
         {
           "file": "package.json",
           "bytes": 5408,
-          "sha256": "c8c2007a8b5dbc6a1fc9edeb42b3ff95aa3bdb0f36c9aea2125d686e9137a664"
+          "sha256": "b789be1f51799706dd94ea11b1e782f45baac5683e12208df7e99e00249b17ed"
         },
         {
           "file": "public/docs/privacy.md",
@@ -4731,7 +4736,7 @@
     {
       "file": ".simple-stt-web.json",
       "bytes": 12157,
-      "sha256": "d528dea6735b2b342ca0f6f25fa1bdacc4e5c47deef283eae172c3178aaad1bf"
+      "sha256": "c32f3970731f71903feff5e18398f26ef84e99d93a8ae1627f73bf742499bb87"
     },
     {
       "file": "LICENSE",
@@ -4784,9 +4789,9 @@
       "sha256": "f31bee6142a9952321f8de528d8673e64f6ce4c02b26f0b13494d8ee086bb66a"
     },
     {
-      "file": "assets/web-BGsYi6RH.js",
-      "bytes": 1410861,
-      "sha256": "ae401bd2252cfd5b9bea7ca39a65a15be39e89c6a1359412535e0241c0fde772"
+      "file": "assets/web-CLH7ehxa.js",
+      "bytes": 1411700,
+      "sha256": "5a713dc7ff17feea736c49397fc9f603e0da760c344c4913ff5529f92ca65dc2"
     },
     {
       "file": "assets/web-DBrl6sWz.css",
@@ -4811,7 +4816,7 @@
     {
       "file": "downloads/manifest.json",
       "bytes": 699,
-      "sha256": "969edd6416aea137c82589cb7d14dede4866a5daf15676dcd5a0104e75b0992c"
+      "sha256": "d2d6f2970f763ef502213b2404a7aaf46104e2c1e1c710ebe8ffab6d3c9f0573"
     },
     {
       "file": "favicon-16x16.png",
@@ -4851,7 +4856,7 @@
     {
       "file": "index.html",
       "bytes": 4882,
-      "sha256": "59b889dc34566f69884e49da2722d9ae23fd5424f958c64b65eaada27599ae28"
+      "sha256": "46c8260afc8d7296ca23db56c2e2abd3877ee2b7869d8a8107f40c8906a24337"
     },
     {
       "file": "licenses/Apache-2.0.txt",
@@ -5391,21 +5396,21 @@
     {
       "file": "sw.js",
       "bytes": 13146,
-      "sha256": "30154e834db7503d17a44166ee874a4cdcb65f987ef3bc5971aa01b63a1fbe86"
+      "sha256": "eda0954080ed9a33657f563bb0a89c469359f2eb2dee6911e5aba49909f10129"
     }
   ],
   "distributions": [
     {
       "id": "extension",
       "file": "simple-stt-extension.zip",
-      "bytes": 158607408,
-      "sha256": "5e73e87edacbb3f79f7e54d9a0a4bfc5a4c461851a2c02935d3a7497e56e40a5"
+      "bytes": 158607771,
+      "sha256": "9c5bbc7d9eaf09cb4c181196e8223a83ad2b74218410583a309db4f0f4166822"
     },
     {
       "id": "portable-offline",
       "file": "simple-stt-offline.html",
-      "bytes": 168773157,
-      "sha256": "967436efa0229c7608ac55e11439067ab20d4d20795de7e03868fbda6fc3dd0b"
+      "bytes": 168776040,
+      "sha256": "4e898681bda74866a1e926d67d0ab24e7cb0ce783664a515c1e03e63bd804b05"
     }
   ],
   "notices": {
@@ -5413,5 +5418,5 @@
     "bytes": 101656,
     "sha256": "74cbe7cb5e380031cd1c24c403b853c1f003bb2ea3a1e891d0571df118ba7da6"
   },
-  "bytes": 227704090
+  "bytes": 227704929
 }
