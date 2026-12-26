@@ -1,12 +1,12 @@
 {
   "schema": 2,
   "kind": "simple-stt-web-release",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "repository": "basedwon/simple-stt",
-  "tag": "v2.0.2",
+  "tag": "v2.0.3",
   "source": {
     "kind": "git",
-    "head": "ea159de8bcce0e975bb8a1b32f0cd364cfe6ae4a",
+    "head": "4db258a9c178663ea48c645ad09fc72307950975",
     "changes": "",
     "changedFiles": [],
     "files": [
@@ -222,8 +222,8 @@
       },
       {
         "file": "adapters/recognition/web-speech.js",
-        "bytes": 11379,
-        "sha256": "d47e35d8b8d8bf519015a537262c0861b4d062f42b5155560cd8f3a04d8d6230"
+        "bytes": 12264,
+        "sha256": "44d6c1886d01f739847ef275bd30ca54a8b496d74c92093d071ffd21cabe88f2"
       },
       {
         "file": "adapters/recognition/whistle-browser.js",
@@ -427,8 +427,8 @@
       },
       {
         "file": "apps/extension/manifest.json",
-        "bytes": 2213,
-        "sha256": "46937395df88828e0882bf4991092894eeb76059cd4be116a72677beb2561681"
+        "bytes": 2193,
+        "sha256": "82a2c753888678635268bbbaa2f2a495c79f620a7958f5784c4082091a3c4b34"
       },
       {
         "file": "apps/extension/navigation.mjs",
@@ -447,8 +447,8 @@
       },
       {
         "file": "apps/extension/popup.html",
-        "bytes": 430,
-        "sha256": "5da3814bbadded35909727243fc0505d114e8b68323462b5821bec8f46a0ca00"
+        "bytes": 437,
+        "sha256": "f87179821951d265af5bdf4a89731649825f5ebab74ff9a44541b06211bd124c"
       },
       {
         "file": "apps/extension/popup.mjs",
@@ -497,8 +497,8 @@
       },
       {
         "file": "apps/extension/workspace.html",
-        "bytes": 475,
-        "sha256": "f2ef1e81581bccf1e7539ef4aa7bf4ee171c73586d4fcf66d451f2d872ee72f6"
+        "bytes": 482,
+        "sha256": "d214615b3107238b4c038fc7ad04507a932725ac565658cc379d37c54fc2eda3"
       },
       {
         "file": "apps/extension/workspace.mjs",
@@ -512,8 +512,8 @@
       },
       {
         "file": "apps/portable/index.html",
-        "bytes": 480,
-        "sha256": "893ff7d0c0db4066b4f4ab1ce3bea05cd31706099b7d13a6681db24a38c34e42"
+        "bytes": 487,
+        "sha256": "c17d72faea6c1b134f5bc35a3b0ba1e2667485692b5b2eeefcebb38d2693c299"
       },
       {
         "file": "apps/portable/offline.js",
@@ -567,8 +567,8 @@
       },
       {
         "file": "apps/tui/model-catalog.cjs",
-        "bytes": 3061,
-        "sha256": "2a998da01fba8beb67218ef02f8f9907aec25eae5402b28eceb65f0e878589c1"
+        "bytes": 3931,
+        "sha256": "f915bc568acf8e3ca21edbbafa82ffbe48cfe038bd3badaddd9b399294d73ca1"
       },
       {
         "file": "apps/tui/operator-host.cjs",
@@ -632,8 +632,8 @@
       },
       {
         "file": "apps/web/client/index.html",
-        "bytes": 4846,
-        "sha256": "a87f329d1eae591966e82d0a3156e00a87d8e70b61522fa3e10e0d650d33eb68"
+        "bytes": 4853,
+        "sha256": "4598684c7c7f2c32787724ec90e253c65d7d675fd85b8e3e0dbdb22854d6c263"
       },
       {
         "file": "apps/web/client/main.js",
@@ -702,8 +702,8 @@
       },
       {
         "file": "apps/web/server/whistle-assets.cjs",
-        "bytes": 7818,
-        "sha256": "054868d92b3ab8d7c910e2c26b31da990feaa1f80af054fcc295d10b41da3530"
+        "bytes": 8334,
+        "sha256": "ca8f65dee0895abc37792144f38a0fb84e1ed032100dcc7de5fd44ef67fc52b6"
       },
       {
         "file": "assets/distribution-notices/licenses/abstract-level-LICENSE.txt",
@@ -1037,8 +1037,8 @@
       },
       {
         "file": "docs/releasing.md",
-        "bytes": 15713,
-        "sha256": "c24ec05e56c9ec09af1840b9bf5bb2e9668f8f4670afe556523d313c5d8ce880"
+        "bytes": 15804,
+        "sha256": "560557d0582f5ed9dc6538fdc461272d7c83cd644c13bdccab273fc9460c1c2a"
       },
       {
         "file": "docs/sdk.md",
@@ -1072,8 +1072,8 @@
       },
       {
         "file": "lib/core/draft-workspace.js",
-        "bytes": 17852,
-        "sha256": "99d39c724a02a890375c24cf572dad4b6f36c45b60a75f64033c9e5c0f626b7a"
+        "bytes": 17949,
+        "sha256": "953d4c7b16e900391106c5e9501b682368fb5a4fbe690a050762b30659fd165f"
       },
       {
         "file": "lib/core/edits.js",
@@ -1087,8 +1087,8 @@
       },
       {
         "file": "lib/core/preferences.js",
-        "bytes": 7029,
-        "sha256": "cd89707f2bd2154a13078b7964dfd7f17a75c92e16ecf643b2b69e58ec056df6"
+        "bytes": 7405,
+        "sha256": "ec811cdd27a0fcdad6e1d783933a663c3ab24751749c3adeed590c951343acfd"
       },
       {
         "file": "lib/core/state-projection.js",
@@ -1117,8 +1117,8 @@
       },
       {
         "file": "lib/core/workspace-speech.js",
-        "bytes": 19521,
-        "sha256": "94378a5b2a1f3273095c4378999165ab24102dfdd546b39512f9676df490096b"
+        "bytes": 21524,
+        "sha256": "5e957c50e7442957288829550e04219f8cc4ef14ab6a11daed15ec992551872c"
       },
       {
         "file": "lib/core/workspace-state.js",
@@ -1127,8 +1127,8 @@
       },
       {
         "file": "lib/core/workspace-transfer.js",
-        "bytes": 6081,
-        "sha256": "d965e1c4f57f405284130202c8d7bcdf08b536eb4fbf5b2771856418de932cc8"
+        "bytes": 7443,
+        "sha256": "f55e8ef2b1a9bddd05585f03fab6ce48585fadd5776bcaf405d51e4e76ca95d2"
       },
       {
         "file": "lib/core/workspace.js",
@@ -1202,8 +1202,8 @@
       },
       {
         "file": "lib/editor/shortcuts.js",
-        "bytes": 8983,
-        "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
+        "bytes": 8957,
+        "sha256": "d2f0e0fd211bac0c6af8f12c28bee722d0662152aa15492c19e07da70bfd1a29"
       },
       {
         "file": "lib/editor/workspace-editor.js",
@@ -1242,23 +1242,23 @@
       },
       {
         "file": "lib/runtime/browser-runtime.js",
-        "bytes": 20305,
-        "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
+        "bytes": 20347,
+        "sha256": "694e5da5be05247fc526e934a6ca47fc0153b5b4b23a454f9697cb3ad803bacd"
       },
       {
         "file": "lib/runtime/browser-storage.js",
-        "bytes": 1636,
-        "sha256": "061d22acf06501b898267822126b03af4ebcb8c32a9605e4c529e33c50082e0d"
+        "bytes": 1656,
+        "sha256": "6abaa8f46d1783ebb93c2e27af41ff0e02e41e6c5bc13389910687cdecd5d89e"
       },
       {
         "file": "lib/runtime/create-simple-stt.js",
-        "bytes": 11591,
-        "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
+        "bytes": 12646,
+        "sha256": "f03766efb61a19d339866731f44b2a5d09385de4df2feaa11e9dc4c9ff0f49f0"
       },
       {
         "file": "lib/runtime/create-workspace.js",
-        "bytes": 19678,
-        "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
+        "bytes": 20789,
+        "sha256": "65d9f476149dc5aee2059ba68dd52176440377bd5001e141c57258cf25f055fc"
       },
       {
         "file": "lib/runtime/delivery.js",
@@ -1267,8 +1267,8 @@
       },
       {
         "file": "lib/runtime/draft-recovery.js",
-        "bytes": 7687,
-        "sha256": "1862f73e0d68cadf2fbef5b1ba3b8bdb74934abf6629863c30b64d44bbb26612"
+        "bytes": 8024,
+        "sha256": "627704ea4363484499e6b00f8e0eabba84b7a5bc2bb070c651e228f3cb26e15b"
       },
       {
         "file": "lib/runtime/host-delivery-selection.js",
@@ -1282,8 +1282,8 @@
       },
       {
         "file": "lib/runtime/persistence-writer.js",
-        "bytes": 2680,
-        "sha256": "3f950d1a15d7e27bca2f354bd6d36a7b0c1a6e6ffd8bd69ccb1c1ba829349742"
+        "bytes": 3039,
+        "sha256": "88f5fdbf8986893dca60b1d660eceb7d759f262d119bbc074102dfe505e9a355"
       },
       {
         "file": "lib/runtime/preferences.js",
@@ -1342,8 +1342,8 @@
       },
       {
         "file": "lib/speech/provider.js",
-        "bytes": 1748,
-        "sha256": "0218c64bb268213fd1c454eb4033169f0c978fa791702071324a9cc443107c97"
+        "bytes": 1953,
+        "sha256": "85ca6b5eddefb18b530338a708cbea96f5743d5dadd0a1a65bf04ae3112d84b6"
       },
       {
         "file": "lib/speech/registry.js",
@@ -1382,13 +1382,13 @@
       },
       {
         "file": "lib/storage/history-records.js",
-        "bytes": 14557,
-        "sha256": "cd2da6ce041cdc0ad5729eeb41f152c3bcfdae6cac08303a6af698ad506fad75"
+        "bytes": 14868,
+        "sha256": "b8e9ce14916021135086fabc11d225a7afa722c0da18fb11a3330a216aae1cef"
       },
       {
         "file": "lib/storage/portability.js",
-        "bytes": 2234,
-        "sha256": "4ad6ad37c7cee8b9887dfec40280b45cf9add545c81145e1e0d38f646756ecde"
+        "bytes": 3352,
+        "sha256": "d19905fe9cb9efc712b0cf9bcb5bb89e042d50f64be2cb816738949d2c271dda"
       },
       {
         "file": "lib/storage/portable-repository.js",
@@ -1397,8 +1397,8 @@
       },
       {
         "file": "lib/storage/repository.js",
-        "bytes": 14400,
-        "sha256": "50c5af3b4bee26f13582663311aac82c77dfeec10bdcfe938e32a188a0ee9639"
+        "bytes": 15791,
+        "sha256": "868eeac6c99769d2251f5a7b3a37f9d4f9e6dcfc4d77be50f0585ebbc49261a9"
       },
       {
         "file": "lib/storage/schema.js",
@@ -1412,13 +1412,13 @@
       },
       {
         "file": "lib/storage/switch-workspace.js",
-        "bytes": 913,
-        "sha256": "942525484306e97120e2e42eb81c097c2efbcb1da1cd52b9082aa4ee95cc3e2c"
+        "bytes": 953,
+        "sha256": "a79d142aaa8809f595f1375555d4297d9e083aa48002fb9f64e63bc6e7be80ef"
       },
       {
         "file": "lib/ui/App.vue",
-        "bytes": 20622,
-        "sha256": "52250c5e8f9f69b1d68c924fdbafb7ee090784f54af76de25b5067424be33513"
+        "bytes": 20640,
+        "sha256": "8f020851badc028a427473b7f7560090b3ad6627ff57a62e445d7952a8a7697b"
       },
       {
         "file": "lib/ui/compat/editor-selection.js",
@@ -1482,8 +1482,8 @@
       },
       {
         "file": "lib/ui/components/header/AppHeader.vue",
-        "bytes": 6823,
-        "sha256": "c6fa726bc513c7966e74da006be46891429753db429644aac918d366a6aba94e"
+        "bytes": 6971,
+        "sha256": "4ca34a050c7d741b8f74a8ad2dfc27173a0294d2c6893ee69a90916dffd48b66"
       },
       {
         "file": "lib/ui/components/header/HeaderDraftMenu.vue",
@@ -1592,13 +1592,13 @@
       },
       {
         "file": "lib/ui/components/workspace/WorkspaceEditor.vue",
-        "bytes": 10363,
-        "sha256": "a9e2506cd8564ae815c9947c5c855ed53c53c577a18eb8fbae3f85833437d3dd"
+        "bytes": 10527,
+        "sha256": "cf2e59ce854b40b168d8a6ff96b29aafe0b2d2aaef71e32a522d2e961b790566"
       },
       {
         "file": "lib/ui/components/workspace/WorkspaceSurface.vue",
-        "bytes": 8319,
-        "sha256": "b0f4b40c4d57966e2292a0d8a4e4df93f2c1aa784fab3ed69ea3dd69e08df5a3"
+        "bytes": 8380,
+        "sha256": "5059b16e4577fb99ce264cdf6c4660dfc2b41e063dd0bcd7035cc730d383dbd8"
       },
       {
         "file": "lib/ui/composables/managed-models.js",
@@ -1612,8 +1612,8 @@
       },
       {
         "file": "lib/ui/composables/useAppViews.js",
-        "bytes": 6241,
-        "sha256": "af98a2a2af754dde88044a7c1a95f0ba8fb17fe7627064a27d5e2b8931509883"
+        "bytes": 6277,
+        "sha256": "b4fd8b1b7c32588141383197a1fe46dc3f6f52c56b08678eaceab1e0f3317087"
       },
       {
         "file": "lib/ui/composables/useAudioExport.js",
@@ -1748,7 +1748,7 @@
       {
         "file": "package.json",
         "bytes": 5408,
-        "sha256": "b789be1f51799706dd94ea11b1e782f45baac5683e12208df7e99e00249b17ed"
+        "sha256": "8300ef6d17d5429ab1e11e1cf811091d71e97f7b5391ff05d362c269e23e674c"
       },
       {
         "file": "packages/daemon/assets/simple-stt-logo.png",
@@ -1767,13 +1767,13 @@
       },
       {
         "file": "packages/daemon/cli/commands.cjs",
-        "bytes": 16544,
-        "sha256": "52ee6a74fc1810dd83ad12e421c001eab46a06a85af27ec0a477b98addc21539"
+        "bytes": 16595,
+        "sha256": "c9ca34c7cc7a96fa61b2339370b47e65195c897ef2f7c3e0c2d2172877cb01a4"
       },
       {
         "file": "packages/daemon/cli/lifecycle.cjs",
-        "bytes": 17961,
-        "sha256": "9578b281f8fb1e283b33ee76644e7ce6e50d6caafc0f2013b1c245b50fb7b8ca"
+        "bytes": 19116,
+        "sha256": "fd00765d49993b87e6ef0b1f04837f3f6a5b7b4abf3f13ab05eee7e45dec46be"
       },
       {
         "file": "packages/daemon/cli/logo.cjs",
@@ -1822,8 +1822,8 @@
       },
       {
         "file": "packages/daemon/core/host.cjs",
-        "bytes": 14196,
-        "sha256": "7859ad761eec7093a9d60140c1eb6a04b74ec3d884f1d57cced2ab0d4d6616da"
+        "bytes": 14211,
+        "sha256": "c77ec9dccfb21d2728bb65a704dd3164a3068427003ee157954beb4894348dae"
       },
       {
         "file": "packages/daemon/core/protocol.cjs",
@@ -1893,7 +1893,7 @@
       {
         "file": "packages/daemon/package.json",
         "bytes": 824,
-        "sha256": "2832533dfeab452c2837d67e3fe9e3c6ecb518ba0b34a8ce1cab198165aee8b0"
+        "sha256": "c907fd91739470e97307991f617d3768065325587218a9f0528f785199e80da6"
       },
       {
         "file": "packages/daemon/README.md",
@@ -1937,8 +1937,8 @@
       },
       {
         "file": "packages/daemon/test/unit/lifecycle.test.cjs",
-        "bytes": 14914,
-        "sha256": "0cf39288b61ae5451e766584b4f4e4994060ffc5e559cc40b40b5790bf6c7b8a"
+        "bytes": 16459,
+        "sha256": "72787eca4fe11bd7a9e21418926ad01d2d307a28ba163c76becc4881fd1c5c50"
       },
       {
         "file": "packages/daemon/test/unit/service-child.test.cjs",
@@ -1952,8 +1952,8 @@
       },
       {
         "file": "packages/daemon/test/unit/terminal.test.cjs",
-        "bytes": 14521,
-        "sha256": "294ba8b36dbba160d63e58812a62a9f3a9e465d43811d64e3be6dbab66cf288d"
+        "bytes": 14683,
+        "sha256": "d34ec133278e665fd28cabf0874d39b076f328814158fc236224ea4f8f3d1090"
       },
       {
         "file": "public/.github/workflows/checks.yml",
@@ -2048,12 +2048,12 @@
       {
         "file": "public/package.json",
         "bytes": 884,
-        "sha256": "8e1e03336835fa963b6fa7aeb12b7623dc036bfdcbf7d53f5e9292830ab921c6"
+        "sha256": "08571df8535f2fefe49ad7df542e14d2ff164476bb76413ca94a0ba91abf0c58"
       },
       {
         "file": "public/README.md",
-        "bytes": 14961,
-        "sha256": "69cede997a145ae3e9dbc05e27a248a384e9771b2555d70708589dea8b54b1b8"
+        "bytes": 15106,
+        "sha256": "7e407422df7f9a97886a388061aeaf1fcaf5440b6413df733ce4fb91c5c62961"
       },
       {
         "file": "scripts/build-daemon.cjs",
@@ -2107,8 +2107,8 @@
       },
       {
         "file": "scripts/install-sherpa.py",
-        "bytes": 4984,
-        "sha256": "5268938eee1971145c07cedf68e7a697fa1c7e92269fb0726be0196c3091f855"
+        "bytes": 5408,
+        "sha256": "bcf9f15f66686820e03d8c6d897f7533866d5c12988866d72c7b69609410ca20"
       },
       {
         "file": "scripts/install-silero.py",
@@ -2142,13 +2142,13 @@
       },
       {
         "file": "scripts/press.cjs",
-        "bytes": 7909,
-        "sha256": "ddbc7e8915b3ad5d81fdf23f939cb7b08b2e2f89a6c9b94ae02b234e420a8f18"
+        "bytes": 7784,
+        "sha256": "fe344cb3f84cab7b5f907a35f7c5e77307259d8b6cae9433cd34f61d16532c90"
       },
       {
         "file": "scripts/release-web.cjs",
-        "bytes": 18930,
-        "sha256": "1ba255550740d5e25289874bdddd53f52e7655b252918116e458744f9994bd28"
+        "bytes": 19052,
+        "sha256": "5d70a9157369eb55e050acd65b6298052573ba8e9c6e9de324432db1c1ccf075"
       },
       {
         "file": "scripts/sherpa-local.py",
@@ -2167,8 +2167,8 @@
       },
       {
         "file": "scripts/source-provenance.cjs",
-        "bytes": 7710,
-        "sha256": "93f982dc4d2697d8166d12b73381eff8ec2fb689d69b990326e104b4930b958f"
+        "bytes": 7836,
+        "sha256": "c352f75c98511b094e77851426ca9e3e3ef4f07631ca93051603df015d3cc901"
       },
       {
         "file": "scripts/test.cjs",
@@ -2392,8 +2392,8 @@
       },
       {
         "file": "test/integration/history-retention.test.mjs",
-        "bytes": 5521,
-        "sha256": "42d7a2e793c7d552886e0b68ee00e80d8b9c2adbb54f629d1d188c916860f868"
+        "bytes": 7308,
+        "sha256": "adf6a8bc6357f3b6146e344ad9d0c129c29f606b4c906eb7e024f0c433221c89"
       },
       {
         "file": "test/integration/history-search.test.mjs",
@@ -2572,13 +2572,13 @@
       },
       {
         "file": "test/integration/storage.draft-operations-browser.test.mjs",
-        "bytes": 10651,
-        "sha256": "0a8ab33e54c6a9fcc13a9bf11d90597f9380d15f098829ceee34fd885e055a1e"
+        "bytes": 12578,
+        "sha256": "9e0cf068474960f3d27a015fdc2d70043c37bbc277f18c5bec2372157eeed902"
       },
       {
         "file": "test/integration/storage.draft-operations.test.mjs",
-        "bytes": 14670,
-        "sha256": "9496cc89a0df7f95dc473d2c103c12b73d01724ee2cd2b4d1acd26405591d2a2"
+        "bytes": 17814,
+        "sha256": "cb8d17a875a7965ed05373ed450f83a68e8e8ae0fe4c4ddfe42a928cde73e7f8"
       },
       {
         "file": "test/integration/storage.encryption.test.mjs",
@@ -2612,8 +2612,8 @@
       },
       {
         "file": "test/integration/web-release.test.cjs",
-        "bytes": 23410,
-        "sha256": "67a1b6ddf0e9ea8ce87b083cc586cbe43a1d2e2b5f17657f78ce603b81124920"
+        "bytes": 23935,
+        "sha256": "ed986aa3682555a53a80f1fa8327e94f4ece2c7656e5162cd7c8addd14e694c8"
       },
       {
         "file": "test/integration/whistle-assets.test.cjs",
@@ -2652,13 +2652,13 @@
       },
       {
         "file": "test/unit/adapters.web-speech.test.mjs",
-        "bytes": 27706,
-        "sha256": "c19104acb6c5dd6020984a8c4d85576a500c838f6683b18a2b574e7bab0aed7a"
+        "bytes": 29086,
+        "sha256": "c43205bc1ca02efac7196ff5de1637ac13679fa62bb32c35bd9c7083ae3a9f84"
       },
       {
         "file": "test/unit/audio-file.runtime.test.mjs",
-        "bytes": 4191,
-        "sha256": "eaec5c928cddacc232ff7311b4966cadf565f6b4d84d87717096a6562ac0b012"
+        "bytes": 5578,
+        "sha256": "342ba6709cb34e901296e5abe75bac6e98ba09eb8296befda928bdb0130d4357"
       },
       {
         "file": "test/unit/audio-file.whistle.test.mjs",
@@ -2721,6 +2721,11 @@
         "sha256": "6bb6b1e7c1eb78af381cd39fd8c30e9b17bb98f23f943036ffe5f9b1103fdc29"
       },
       {
+        "file": "test/unit/daemon-bundled-models.test.cjs",
+        "bytes": 3402,
+        "sha256": "ac5c4b4e5301fff4c8ee6477ceb6eafcd782e007a3212cf8dd1886765c306e98"
+      },
+      {
         "file": "test/unit/daemon-host.test.cjs",
         "bytes": 14402,
         "sha256": "e1223f15d82a0fb629777a4ede699b0d9e5f5ebf3402c7418ea1e2977af2c6f0"
@@ -2737,8 +2742,8 @@
       },
       {
         "file": "test/unit/draft-recovery.test.mjs",
-        "bytes": 9784,
-        "sha256": "8e2c32fc0e87bbd694cd711e7615c5ed5aa276b3564882c9c52151c3377d3e85"
+        "bytes": 11512,
+        "sha256": "8b540899a7db183efae35d95340c6db619487e20708d80300cbdd2c7be997f43"
       },
       {
         "file": "test/unit/extension.badge.test.mjs",
@@ -2932,8 +2937,8 @@
       },
       {
         "file": "test/unit/portable.resources.test.cjs",
-        "bytes": 11593,
-        "sha256": "dcac5cca1a744cf906b8524e104b61898eee3d53603448cf046f0a6aa7531c98"
+        "bytes": 11525,
+        "sha256": "30101622d882353b056543626335f3cdfb0499e1e4556aacc60074b248b94433"
       },
       {
         "file": "test/unit/project-config.test.cjs",
@@ -2967,8 +2972,8 @@
       },
       {
         "file": "test/unit/sdk.shortcuts.test.mjs",
-        "bytes": 18738,
-        "sha256": "78907090b26269a02fd5d384a22c87cbd142034a14081c4ee3a95beff32b74d3"
+        "bytes": 18670,
+        "sha256": "23176c22642b5ba6dd68f7d3f2108d764137318a51fa34b942289408416f00bf"
       },
       {
         "file": "test/unit/search.settings.test.mjs",
@@ -2991,6 +2996,11 @@
         "sha256": "5ea1692d2a53c0c46ee6fd53af44e3d711cc802bc186048aaeb6c35b2b9b5beb"
       },
       {
+        "file": "test/unit/sherpa-runtime.test.cjs",
+        "bytes": 2620,
+        "sha256": "6700ccc12e707bebb3aa325a8d749a550c54fac840251b4c644a6eae06455aa5"
+      },
+      {
         "file": "test/unit/silero-vad.test.mjs",
         "bytes": 2645,
         "sha256": "0a6d612ceed007b0c8f6e4a4d9fb7e7cf9dcdd2aee68cb95048ad55b07b49d66"
@@ -3004,6 +3014,11 @@
         "file": "test/unit/speech-continuous-capture.test.mjs",
         "bytes": 13968,
         "sha256": "8e46bae695129b17f3c5e806b34f5a20a05712a8ab5f6e8c60f8710bc6ccf4da"
+      },
+      {
+        "file": "test/unit/speech-draft-handoff.test.mjs",
+        "bytes": 5123,
+        "sha256": "248692a4273267869e958f7198b70d5c72421947a45af7a28ce24550e03b1cae"
       },
       {
         "file": "test/unit/speech-session.test.cjs",
@@ -3062,8 +3077,8 @@
       },
       {
         "file": "test/unit/ui.clipboard-shortcuts.test.mjs",
-        "bytes": 8708,
-        "sha256": "599f2434a619589b33d722ff349ad8d569d11f6c210fb7d5fc7afefcd65d509e"
+        "bytes": 10483,
+        "sha256": "43dbc9eee0560030034e510f24dc51c6b25356a44a58cec3e307cc16c81a2dd0"
       },
       {
         "file": "test/unit/ui.contact.test.mjs",
@@ -3162,8 +3177,8 @@
       },
       {
         "file": "test/unit/ui.preferences.test.mjs",
-        "bytes": 9114,
-        "sha256": "53f66298e6bb660aa9a0e21b43ff54e890ea6922fa22262616eb60d0b797ed6e"
+        "bytes": 9866,
+        "sha256": "92927511f2c09c8fb28c19b3d2600721033672c8055f75c78825f1501c9bdf52"
       },
       {
         "file": "test/unit/ui.reader-controls.test.mjs",
@@ -3247,8 +3262,8 @@
       },
       {
         "file": "test/unit/web.icons.test.cjs",
-        "bytes": 3520,
-        "sha256": "277dce64a35549a340c0bf3828bde5bc6dbcd1df2dfdd1269e8d6c67328004d9"
+        "bytes": 3811,
+        "sha256": "f5ab3b99f41c4473fad17963094fb70a3aa3a6803ddbc0a78868146ed6fd9a02"
       },
       {
         "file": "test/unit/web.startup-owner.test.mjs",
@@ -3302,15 +3317,19 @@
       }
     ]
   },
-  "extensionProfile": "direct",
+  "extensionProfile": "store",
   "downloadExtensionProfile": "direct",
-  "storeUpload": null,
+  "storeUpload": {
+    "file": "simple-stt-extension-store.zip",
+    "bytes": 157652847,
+    "sha256": "07f1e8ecd06327d0427800b56185d0b67ad0f24cd9611aa0c42aebf7da33e86a"
+  },
   "sourceRole": "export-checkout",
   "build": {
-    "mode": "rebuilt-in-this-command",
+    "mode": "existing-artifacts",
     "portableSource": {
       "kind": "git",
-      "head": "ea159de8bcce0e975bb8a1b32f0cd364cfe6ae4a",
+      "head": "9ded838fb3b40ec8653490f487237492480bff73",
       "changes": "",
       "changedFiles": [],
       "files": [
@@ -3526,8 +3545,8 @@
         },
         {
           "file": "adapters/recognition/web-speech.js",
-          "bytes": 11379,
-          "sha256": "d47e35d8b8d8bf519015a537262c0861b4d062f42b5155560cd8f3a04d8d6230"
+          "bytes": 12264,
+          "sha256": "44d6c1886d01f739847ef275bd30ca54a8b496d74c92093d071ffd21cabe88f2"
         },
         {
           "file": "adapters/recognition/whistle-browser.js",
@@ -3616,8 +3635,8 @@
         },
         {
           "file": "apps/portable/index.html",
-          "bytes": 480,
-          "sha256": "893ff7d0c0db4066b4f4ab1ce3bea05cd31706099b7d13a6681db24a38c34e42"
+          "bytes": 487,
+          "sha256": "c17d72faea6c1b134f5bc35a3b0ba1e2667485692b5b2eeefcebb38d2693c299"
         },
         {
           "file": "apps/portable/offline.js",
@@ -3711,8 +3730,8 @@
         },
         {
           "file": "apps/web/client/index.html",
-          "bytes": 4846,
-          "sha256": "a87f329d1eae591966e82d0a3156e00a87d8e70b61522fa3e10e0d650d33eb68"
+          "bytes": 4853,
+          "sha256": "4598684c7c7f2c32787724ec90e253c65d7d675fd85b8e3e0dbdb22854d6c263"
         },
         {
           "file": "apps/web/client/main.js",
@@ -4021,8 +4040,8 @@
         },
         {
           "file": "lib/core/draft-workspace.js",
-          "bytes": 17852,
-          "sha256": "99d39c724a02a890375c24cf572dad4b6f36c45b60a75f64033c9e5c0f626b7a"
+          "bytes": 17949,
+          "sha256": "953d4c7b16e900391106c5e9501b682368fb5a4fbe690a050762b30659fd165f"
         },
         {
           "file": "lib/core/edits.js",
@@ -4036,8 +4055,8 @@
         },
         {
           "file": "lib/core/preferences.js",
-          "bytes": 7029,
-          "sha256": "cd89707f2bd2154a13078b7964dfd7f17a75c92e16ecf643b2b69e58ec056df6"
+          "bytes": 7405,
+          "sha256": "ec811cdd27a0fcdad6e1d783933a663c3ab24751749c3adeed590c951343acfd"
         },
         {
           "file": "lib/core/state-projection.js",
@@ -4066,8 +4085,8 @@
         },
         {
           "file": "lib/core/workspace-speech.js",
-          "bytes": 19521,
-          "sha256": "94378a5b2a1f3273095c4378999165ab24102dfdd546b39512f9676df490096b"
+          "bytes": 21524,
+          "sha256": "5e957c50e7442957288829550e04219f8cc4ef14ab6a11daed15ec992551872c"
         },
         {
           "file": "lib/core/workspace-state.js",
@@ -4076,8 +4095,8 @@
         },
         {
           "file": "lib/core/workspace-transfer.js",
-          "bytes": 6081,
-          "sha256": "d965e1c4f57f405284130202c8d7bcdf08b536eb4fbf5b2771856418de932cc8"
+          "bytes": 7443,
+          "sha256": "f55e8ef2b1a9bddd05585f03fab6ce48585fadd5776bcaf405d51e4e76ca95d2"
         },
         {
           "file": "lib/core/workspace.js",
@@ -4151,8 +4170,8 @@
         },
         {
           "file": "lib/editor/shortcuts.js",
-          "bytes": 8983,
-          "sha256": "6c4e766d5a09373197554e54ce85ad8dd5cdc54c0b6d43d57508b7c8df0f6bb9"
+          "bytes": 8957,
+          "sha256": "d2f0e0fd211bac0c6af8f12c28bee722d0662152aa15492c19e07da70bfd1a29"
         },
         {
           "file": "lib/editor/workspace-editor.js",
@@ -4191,23 +4210,23 @@
         },
         {
           "file": "lib/runtime/browser-runtime.js",
-          "bytes": 20305,
-          "sha256": "695e3d671c5f116a5fcbf5731b42c56c61f2650932661e786d88694456073a8d"
+          "bytes": 20347,
+          "sha256": "694e5da5be05247fc526e934a6ca47fc0153b5b4b23a454f9697cb3ad803bacd"
         },
         {
           "file": "lib/runtime/browser-storage.js",
-          "bytes": 1636,
-          "sha256": "061d22acf06501b898267822126b03af4ebcb8c32a9605e4c529e33c50082e0d"
+          "bytes": 1656,
+          "sha256": "6abaa8f46d1783ebb93c2e27af41ff0e02e41e6c5bc13389910687cdecd5d89e"
         },
         {
           "file": "lib/runtime/create-simple-stt.js",
-          "bytes": 11591,
-          "sha256": "2e7b7b498de6f2df6eaf7c72029609620d921640c9fa39609b7e78823219e88e"
+          "bytes": 12646,
+          "sha256": "f03766efb61a19d339866731f44b2a5d09385de4df2feaa11e9dc4c9ff0f49f0"
         },
         {
           "file": "lib/runtime/create-workspace.js",
-          "bytes": 19678,
-          "sha256": "74833b08d3662925aaa63815fd4fbd01bf56effcfa36ab5d40a1103c5e0cc1df"
+          "bytes": 20789,
+          "sha256": "65d9f476149dc5aee2059ba68dd52176440377bd5001e141c57258cf25f055fc"
         },
         {
           "file": "lib/runtime/delivery.js",
@@ -4216,8 +4235,8 @@
         },
         {
           "file": "lib/runtime/draft-recovery.js",
-          "bytes": 7687,
-          "sha256": "1862f73e0d68cadf2fbef5b1ba3b8bdb74934abf6629863c30b64d44bbb26612"
+          "bytes": 8024,
+          "sha256": "627704ea4363484499e6b00f8e0eabba84b7a5bc2bb070c651e228f3cb26e15b"
         },
         {
           "file": "lib/runtime/host-delivery-selection.js",
@@ -4231,8 +4250,8 @@
         },
         {
           "file": "lib/runtime/persistence-writer.js",
-          "bytes": 2680,
-          "sha256": "3f950d1a15d7e27bca2f354bd6d36a7b0c1a6e6ffd8bd69ccb1c1ba829349742"
+          "bytes": 3039,
+          "sha256": "88f5fdbf8986893dca60b1d660eceb7d759f262d119bbc074102dfe505e9a355"
         },
         {
           "file": "lib/runtime/preferences.js",
@@ -4291,8 +4310,8 @@
         },
         {
           "file": "lib/speech/provider.js",
-          "bytes": 1748,
-          "sha256": "0218c64bb268213fd1c454eb4033169f0c978fa791702071324a9cc443107c97"
+          "bytes": 1953,
+          "sha256": "85ca6b5eddefb18b530338a708cbea96f5743d5dadd0a1a65bf04ae3112d84b6"
         },
         {
           "file": "lib/speech/registry.js",
@@ -4331,13 +4350,13 @@
         },
         {
           "file": "lib/storage/history-records.js",
-          "bytes": 14557,
-          "sha256": "cd2da6ce041cdc0ad5729eeb41f152c3bcfdae6cac08303a6af698ad506fad75"
+          "bytes": 14868,
+          "sha256": "b8e9ce14916021135086fabc11d225a7afa722c0da18fb11a3330a216aae1cef"
         },
         {
           "file": "lib/storage/portability.js",
-          "bytes": 2234,
-          "sha256": "4ad6ad37c7cee8b9887dfec40280b45cf9add545c81145e1e0d38f646756ecde"
+          "bytes": 3352,
+          "sha256": "d19905fe9cb9efc712b0cf9bcb5bb89e042d50f64be2cb816738949d2c271dda"
         },
         {
           "file": "lib/storage/portable-repository.js",
@@ -4346,8 +4365,8 @@
         },
         {
           "file": "lib/storage/repository.js",
-          "bytes": 14400,
-          "sha256": "50c5af3b4bee26f13582663311aac82c77dfeec10bdcfe938e32a188a0ee9639"
+          "bytes": 15791,
+          "sha256": "868eeac6c99769d2251f5a7b3a37f9d4f9e6dcfc4d77be50f0585ebbc49261a9"
         },
         {
           "file": "lib/storage/schema.js",
@@ -4361,13 +4380,13 @@
         },
         {
           "file": "lib/storage/switch-workspace.js",
-          "bytes": 913,
-          "sha256": "942525484306e97120e2e42eb81c097c2efbcb1da1cd52b9082aa4ee95cc3e2c"
+          "bytes": 953,
+          "sha256": "a79d142aaa8809f595f1375555d4297d9e083aa48002fb9f64e63bc6e7be80ef"
         },
         {
           "file": "lib/ui/App.vue",
-          "bytes": 20622,
-          "sha256": "52250c5e8f9f69b1d68c924fdbafb7ee090784f54af76de25b5067424be33513"
+          "bytes": 20640,
+          "sha256": "8f020851badc028a427473b7f7560090b3ad6627ff57a62e445d7952a8a7697b"
         },
         {
           "file": "lib/ui/compat/editor-selection.js",
@@ -4431,8 +4450,8 @@
         },
         {
           "file": "lib/ui/components/header/AppHeader.vue",
-          "bytes": 6823,
-          "sha256": "c6fa726bc513c7966e74da006be46891429753db429644aac918d366a6aba94e"
+          "bytes": 6971,
+          "sha256": "4ca34a050c7d741b8f74a8ad2dfc27173a0294d2c6893ee69a90916dffd48b66"
         },
         {
           "file": "lib/ui/components/header/HeaderDraftMenu.vue",
@@ -4541,13 +4560,13 @@
         },
         {
           "file": "lib/ui/components/workspace/WorkspaceEditor.vue",
-          "bytes": 10363,
-          "sha256": "a9e2506cd8564ae815c9947c5c855ed53c53c577a18eb8fbae3f85833437d3dd"
+          "bytes": 10527,
+          "sha256": "cf2e59ce854b40b168d8a6ff96b29aafe0b2d2aaef71e32a522d2e961b790566"
         },
         {
           "file": "lib/ui/components/workspace/WorkspaceSurface.vue",
-          "bytes": 8319,
-          "sha256": "b0f4b40c4d57966e2292a0d8a4e4df93f2c1aa784fab3ed69ea3dd69e08df5a3"
+          "bytes": 8380,
+          "sha256": "5059b16e4577fb99ce264cdf6c4660dfc2b41e063dd0bcd7035cc730d383dbd8"
         },
         {
           "file": "lib/ui/composables/managed-models.js",
@@ -4561,8 +4580,8 @@
         },
         {
           "file": "lib/ui/composables/useAppViews.js",
-          "bytes": 6241,
-          "sha256": "af98a2a2af754dde88044a7c1a95f0ba8fb17fe7627064a27d5e2b8931509883"
+          "bytes": 6277,
+          "sha256": "b4fd8b1b7c32588141383197a1fe46dc3f6f52c56b08678eaceab1e0f3317087"
         },
         {
           "file": "lib/ui/composables/useAudioExport.js",
@@ -4697,7 +4716,7 @@
         {
           "file": "package.json",
           "bytes": 5408,
-          "sha256": "b789be1f51799706dd94ea11b1e782f45baac5683e12208df7e99e00249b17ed"
+          "sha256": "8300ef6d17d5429ab1e11e1cf811091d71e97f7b5391ff05d362c269e23e674c"
         },
         {
           "file": "public/docs/privacy.md",
@@ -4721,8 +4740,8 @@
         },
         {
           "file": "scripts/press.cjs",
-          "bytes": 7909,
-          "sha256": "ddbc7e8915b3ad5d81fdf23f939cb7b08b2e2f89a6c9b94ae02b234e420a8f18"
+          "bytes": 7784,
+          "sha256": "fe344cb3f84cab7b5f907a35f7c5e77307259d8b6cae9433cd34f61d16532c90"
         }
       ]
     }
@@ -4736,7 +4755,7 @@
     {
       "file": ".simple-stt-web.json",
       "bytes": 12157,
-      "sha256": "c32f3970731f71903feff5e18398f26ef84e99d93a8ae1627f73bf742499bb87"
+      "sha256": "0f06f783ce175899b4e84277b98f970bca88d57b2413153e8f7c704cc8e0eb28"
     },
     {
       "file": "LICENSE",
@@ -4789,14 +4808,14 @@
       "sha256": "f31bee6142a9952321f8de528d8673e64f6ce4c02b26f0b13494d8ee086bb66a"
     },
     {
-      "file": "assets/web-CLH7ehxa.js",
-      "bytes": 1411700,
-      "sha256": "5a713dc7ff17feea736c49397fc9f603e0da760c344c4913ff5529f92ca65dc2"
+      "file": "assets/web-b4WVAfmA.js",
+      "bytes": 1416876,
+      "sha256": "e67f88b2ffcf8c6c4a4e7eb6c8112cb0ae5bba378742257c4e21e36d5aedf9cc"
     },
     {
-      "file": "assets/web-DBrl6sWz.css",
+      "file": "assets/web-ycyVFaCa.css",
       "bytes": 842627,
-      "sha256": "6376c6690f1439aa482dd96a5393127430f93efc4447cd660506f0f78ebffcfd"
+      "sha256": "bde66201aa0d2cbba43bc25bebaddf2fee6e4cb721ae2595b578468cfa5dca0f"
     },
     {
       "file": "assets/worker-CfrAxpEQ.js",
@@ -4816,7 +4835,7 @@
     {
       "file": "downloads/manifest.json",
       "bytes": 699,
-      "sha256": "d2d6f2970f763ef502213b2404a7aaf46104e2c1e1c710ebe8ffab6d3c9f0573"
+      "sha256": "051e764b271be4e1761fe1b599a00ed2235f31a59ebaee7a04b3ff0ac2a6887d"
     },
     {
       "file": "favicon-16x16.png",
@@ -4855,8 +4874,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 4882,
-      "sha256": "46c8260afc8d7296ca23db56c2e2abd3877ee2b7869d8a8107f40c8906a24337"
+      "bytes": 4889,
+      "sha256": "664963371e204c80773d69397aae4d759010a1340c47f5028fc5eb9aaf645c0d"
     },
     {
       "file": "licenses/Apache-2.0.txt",
@@ -5396,21 +5415,21 @@
     {
       "file": "sw.js",
       "bytes": 13146,
-      "sha256": "eda0954080ed9a33657f563bb0a89c469359f2eb2dee6911e5aba49909f10129"
+      "sha256": "28ef64bb20f81e4e3d7a9a292329bfe741489ae2f51e2f3bfc18dd6704afa9b3"
     }
   ],
   "distributions": [
     {
       "id": "extension",
       "file": "simple-stt-extension.zip",
-      "bytes": 158607771,
-      "sha256": "9c5bbc7d9eaf09cb4c181196e8223a83ad2b74218410583a309db4f0f4166822"
+      "bytes": 158609652,
+      "sha256": "60c942f932283f4992f6bc07ed5ecbb80a7e504a15f71f468e3d63054b4b4ebb"
     },
     {
       "id": "portable-offline",
       "file": "simple-stt-offline.html",
-      "bytes": 168776040,
-      "sha256": "4e898681bda74866a1e926d67d0ab24e7cb0ce783664a515c1e03e63bd804b05"
+      "bytes": 168786092,
+      "sha256": "67b977bec0fc0f436637f46b9f05253bca0a34a0eea0eca44ec315f27282bd7d"
     }
   ],
   "notices": {
@@ -5418,5 +5437,5 @@
     "bytes": 101656,
     "sha256": "74cbe7cb5e380031cd1c24c403b853c1f003bb2ea3a1e891d0571df118ba7da6"
   },
-  "bytes": 227704929
+  "bytes": 227710112
 }
