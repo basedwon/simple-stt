@@ -100,15 +100,22 @@ def install_runtime(root):
     runtime = root / "runtime-v2.0.4"
     python = runtime / ("Scripts/python.exe" if __import__("os").name == "nt"
                         else "bin/python")
-    if not python.is_file():
-        venv.EnvBuilder(with_pip=True).create(runtime)
-    probe = subprocess.run([str(python), "-c",
-                            "import sherpa_onnx, numpy, websockets"],
-                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    if probe.returncode:
-        subprocess.run([str(python), "-m", "pip", "install", "--no-cache-dir",
-                        "sherpa-onnx==2.0.4", "numpy==2.2.6",
-                        "websockets==15.0.1"], check=True)
+    runtime.mkdir(exist_ok=True)
+    pending = runtime / ".simple-stt-installing"
+    pending.touch()
+    quiet = {"stdout": subprocess.DEVNULL, "stderr": subprocess.DEVNULL}
+    probe = [str(python), "-I", "-c", "import sherpa_onnx, numpy, websockets"]
+    complete = python.is_file() and (runtime / "pyvenv.cfg").is_file()
+    if not complete or subprocess.run(probe, **quiet).returncode:
+        pip = [str(python), "-I", "-m", "pip", "--require-virtualenv"]
+        if not complete or subprocess.run(
+                pip + ["--version"], **quiet).returncode:
+            venv.EnvBuilder(with_pip=True).create(runtime)
+        subprocess.run(pip + ["install", "--no-cache-dir", "--force-reinstall",
+                              "sherpa-onnx==2.0.4", "numpy==2.2.6",
+                              "websockets==15.0.1"], check=True)
+        subprocess.run(probe, check=True)
+    pending.replace(runtime / ".simple-stt-verified")
 
 
 if __name__ == "__main__":

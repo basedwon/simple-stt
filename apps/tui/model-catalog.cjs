@@ -1,7 +1,7 @@
 // apps/tui/model-catalog.cjs
 
 const path = require('node:path')
-const { existsSync } = require('node:fs')
+const { existsSync, readdirSync } = require('node:fs')
 
 const models = [
   {
@@ -63,6 +63,24 @@ function modelPaths(config, id) {
   return { model, root, folder, runtime, python }
 }
 
+function runtimeReady(runtime) {
+  if (existsSync(path.join(runtime, '.simple-stt-installing'))) return false
+  if (existsSync(path.join(runtime, '.simple-stt-verified'))) return true
+  // Pre-receipt venvs must have all three completed wheel installs.
+  const lib = path.join(runtime, process.platform === 'win32' ? 'Lib' : 'lib')
+  try {
+    const roots = process.platform === 'win32' ? [''] :
+      readdirSync(lib).filter(name => /^python3\.\d+$/.test(name))
+    return roots.some(root => {
+      const site = path.join(lib, root, 'site-packages')
+      return ['sherpa_onnx-2.0.4', 'numpy-2.2.6', 'websockets-15.0.1']
+        .every(wheel => existsSync(path.join(site, wheel + '.dist-info',
+          'RECORD')) && existsSync(path.join(site, wheel.split('-')[0],
+          '__init__.py')))
+    })
+  } catch { return false }
+}
+
 function installed(config, id) {
   const { model, folder, python, runtime } = modelPaths(config, id)
   if (id === 'kokoro-server') {
@@ -71,7 +89,7 @@ function installed(config, id) {
       path.join(runtime, 'node_modules/onnxruntime-node/package.json'))
   }
   return existsSync(python) && model.files.every(file =>
-    existsSync(path.join(folder, file)))
+    existsSync(path.join(folder, file))) && runtimeReady(runtime)
 }
 
 module.exports = { models, modelPaths, installed, browserModels, ttsModels,

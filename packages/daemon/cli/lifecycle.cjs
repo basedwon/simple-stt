@@ -204,6 +204,7 @@ class Lifecycle extends EventEmitter {
       path.resolve(__dirname, '../bin/simple-stt-cli.js')
     this.child = null
     this.selected = null
+    this.createdOwner = null
     this.snapshot = { state: 'new', phase: 'configuration', ready: false,
       dataRoot: this.settings.dataRoot, stages: [...STAGES],
       completedStages: [] }
@@ -297,6 +298,8 @@ class Lifecycle extends EventEmitter {
       })
       this.child.unref()
       await this.untilReady(owner)
+      // Polling can follow a replacement. Only our own launch grants custody.
+      this.createdOwner = publicOwner(owner)
       return { owner: this.selected, created: true }
     } catch (error) {
       const latest = this.store.read()
@@ -439,11 +442,20 @@ class Lifecycle extends EventEmitter {
       .finally(() => { this.operation = null })
     return this.operation
   }
-  async stopOnce(action) {
+  async stopOnce(action, expected = this.createdOwner) {
+    const done = { stopped: true, alreadyStopped: true }
+    const restarting = action === 'restart'
+    if (!restarting && expected) {
+      const active = this.store.read()
+      if (active?.kind === 'daemon' && !matches(active, expected)) return done
+    }
     const owner = await this.inspectOwner()
-    if (!owner) return { stopped: true, alreadyStopped: true }
+    if (restarting && expected && !matches(owner, expected))
+      throw failure('Service changed before restart', 'CONFLICT')
+    if (!owner) return done
     if (owner.kind !== 'daemon')
       throw failure('The desktop application owns this service', 'EMBEDDED')
+    if (expected && !matches(owner, expected)) return done
     let acknowledged = false
     let commandError
     try {
@@ -469,13 +481,24 @@ class Lifecycle extends EventEmitter {
   async restart() {
     if (this.operation) return this.operation
     this.operation = (async () => {
-      await this.stopOnce('restart')
+      const current = this.store.read()
+      if (this.selected && !matches(current, this.selected))
+        throw failure('Service changed before restart', 'CONFLICT')
+      if (current && !exited(current, this.inspect)) {
+        if (!current.settings)
+          throw failure('Running service settings are missing', 'OWNER')
+        this.settings = current.settings
+        await this.stopOnce('restart', current)
+      } else if (this.selected) {
+        throw failure('Selected service stopped before restart', 'OFFLINE')
+      }
       return this.startOnce()
     })().finally(() => { this.operation = null })
     return this.operation
   }
   detach() {
-    if (this.selected) this.store.detach?.(this.selected)
+    if (this.createdOwner && matches(this.store.read(), this.createdOwner))
+      this.store.detach?.(this.createdOwner)
   }
   close() {
     this.closed = true

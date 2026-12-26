@@ -232,7 +232,7 @@ class ServiceHost extends EventEmitter {
       if (await this.api.handler(req, res, url)) return
       if (this.web.state === 'ready' && this.options.modelAssets) {
         for (const assets of this.options.modelAssets)
-          if (await assets.handler(req, res, url)) return true
+          if (await assets.handler(req, res, url, this.web.root)) return true
       }
       return serveWeb(this.web, url.pathname, res, req.method)
     } catch (error) {

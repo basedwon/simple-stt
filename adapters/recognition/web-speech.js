@@ -16,6 +16,16 @@ function normalizeLanguage(value) {
   return String(value || 'en-US').trim() || 'en-US'
 }
 
+// A leaked sequence marker separates phrases. Removing it must never
+// join two unrelated words into a command such as "send draft".
+function transcript(raw) {
+  if (!/<\/?s>/i.test(raw)) return { text: raw }
+  const fragments = raw.split(/<\/?s>/i)
+    .map(part => part.replace(/\s+/g, ' ').trim()).filter(Boolean)
+  const text = fragments.join(' ')
+  return fragments.length > 1 ? { text, fragments } : { text }
+}
+
 function stopTracks(stream) {
   for (const track of stream?.getTracks?.() || []) {
     try { track.stop() } catch {}
@@ -228,14 +238,15 @@ function createWebSpeechProvider({
               event.resultIndex >= 0
               ? Math.min(event.resultIndex, results.length) : 0
             const updates = []
+            const prior = pending.keys().next().value
             for (const index of pending.keys()) {
               if (index >= results.length) pending.delete(index)
             }
             for (let index = from; index < results.length; index += 1) {
               if (!live(own)) return
               const result = results[index]
-              const text = result?.[0]?.transcript
-              if (typeof text !== 'string') {
+              const raw = result?.[0]?.transcript
+              if (typeof raw !== 'string') {
                 pending.delete(index)
                 continue
               }
@@ -244,18 +255,26 @@ function createWebSpeechProvider({
                 if (delivered.has(index)) continue
                 delivered.add(index)
                 stats.finals++
-                updates.push({ id: index, text, final: true })
+                const phrase = transcript(raw)
+                updates.push({ id: index, text: phrase.text, final: true })
                 context.onEvent({ type: 'final',
-                  id: `web-speech-${run}-${index}`, text })
-              } else pending.set(index, text)
+                  id: `web-speech-${run}-${index}`, ...phrase })
+              } else pending.set(index, raw)
             }
             if (!live(own)) return
             const slots = [...pending].sort(([left], [right]) => left - right)
-            for (const [id, text] of slots) updates.push({ id, text })
-            if (slots.length) context.onEvent({ type: 'interim',
-              id: `web-speech-${run}-${slots[0][0]}`,
-              text: slots.map(([, text]) => text).join(' ')
-                .replace(/\s+/g, ' ').trim() })
+            for (const [id, raw] of slots)
+              updates.push({ id, text: transcript(raw).text })
+            if (slots.length) {
+              const raw = slots.map(([, text]) => text).join(' ')
+                .replace(/\s+/g, ' ').trim()
+              context.onEvent({ type: 'interim',
+                id: `web-speech-${run}-${slots[0][0]}`, ...transcript(raw) })
+            } else if (prior !== undefined && !delivered.has(prior)) {
+              // The browser retracted a provisional slot without a final.
+              context.onEvent({ type: 'interim',
+                id: `web-speech-${run}-${prior}`, text: '' })
+            }
             if (visual(own)) activity.update(updates)
             stats.pending = slots.length
             stats.lastHandlerMs = duration(clock() - entered)

@@ -2,7 +2,7 @@
 
 const { createHash } = require('node:crypto')
 const { constants } = require('node:fs')
-const { copyFile, mkdir, open } = require('node:fs/promises')
+const { copyFile, mkdir, open, realpath } = require('node:fs/promises')
 const path = require('node:path')
 const { pipeline } = require('node:stream/promises')
 const { projectConfig } = require('../../../config/project.cjs')
@@ -24,7 +24,7 @@ function createWhistleAssets(opts = {}) {
   const byRoute = new Map(files.map(file => [routeKey(file), file]))
   const directoryFor = opts.directoryFor || defaultDirectoryFor(opts)
 
-  async function handler(req, res, url) {
+  async function handler(req, res, url, webRoot) {
     if (!isAssetPath(url.pathname, prefix)) return false
     const file = routeFile(url.pathname, byRoute)
     if (!file) return assetJson(res, 404, 'not-found')
@@ -33,7 +33,9 @@ function createWhistleAssets(opts = {}) {
       return assetJson(res, 405, 'method-not-allowed')
     }
     try {
-      const handle = await openVerifiedAsset(file, directoryFor(file))
+      const bundled = webRoot && path.join(webRoot, 'models', family,
+        file.revision)
+      const handle = await openVerifiedAsset(file, directoryFor(file), bundled)
       try {
         res.writeHead(200, assetHeaders(file))
         if (req.method === 'HEAD') {
@@ -96,7 +98,7 @@ async function verifyWhistleAsset(file, directory) {
   await handle.close()
 }
 
-async function openVerifiedAsset(file, directory) {
+async function openVerifiedAsset(file, directory, bundled) {
   const root = path.resolve(directory)
   const target = path.resolve(root, file.name)
   if (!target.startsWith(root + path.sep)) throw assetError('ASSET_MISSING')
@@ -104,7 +106,14 @@ async function openVerifiedAsset(file, directory) {
   try {
     handle = await open(target, constants.O_RDONLY | constants.O_NOFOLLOW)
   } catch (error) {
-    throw missingAssetError(error)
+    if (!bundled || error.code !== 'ENOENT') throw missingAssetError(error)
+    // Only the exact pinned route may fall back to the prepared web root.
+    const candidate = path.join(bundled, file.name)
+    const resolved = await realpath(candidate).catch(cause => {
+      throw missingAssetError(cause)
+    })
+    if (resolved !== candidate) throw assetError('ASSET_MISSING')
+    return openVerifiedAsset(file, bundled)
   }
   try {
     const before = await handle.stat()

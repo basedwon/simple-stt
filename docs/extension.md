@@ -6,7 +6,7 @@ The extension runs the shared Simple STT workspace in its own tab. Its popup con
 
 ## Install the prepared extension
 
-Download [simple-stt-extension.zip](https://github.com/basedwon/simple-stt/releases/download/v2.0.2/simple-stt-extension.zip) and extract it into a folder you intend to keep.
+Download [simple-stt-extension.zip](https://github.com/basedwon/simple-stt/releases/latest/download/simple-stt-extension.zip) and extract it into a folder you intend to keep.
 
 1. Open `chrome://extensions` and enable **Developer mode**.
 2. Choose **Load unpacked** and select the extracted folder containing `manifest.json`.

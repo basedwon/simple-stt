@@ -232,6 +232,7 @@ class Commands {
       if (action === 'start' || action === 'attach') {
         const result = await lifecycle[action]()
         created = result.created
+        if (!created) lifecycle.foreground = false
       }
       ready = true
       if (requestedQuit) await stop()
